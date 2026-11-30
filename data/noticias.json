@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-11-27T08:35-03:00",
+ "actualizado": "2026-11-30T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Nvidia cae en la previa mientras Huang se prepara para declarar en el Congreso",
+     "resumen": "Los futuros de Wall Street suben por el renovado optimismo con la IA, pero Nvidia va en contra y baja antes de que Jensen Huang declare ante el Congreso de EE.UU.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-11-30",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-102127976.html"
+    },
     {
      "titulo": "Nvidia encabeza la venta de tecnológicas y se diluye el rally por Huang",
      "resumen": "Las tecnológicas se hundieron el miércoles, aunque cerraron lejos de los mínimos. Nvidia lideró la caída del sector de chips al volver las dudas sobre la IA, mientras se desinflaba el rally por el regreso de Huang.",
@@ -18,13 +25,6 @@
      "fuente": "CNBC",
      "fecha": "2026-11-24",
      "url": "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html"
-    },
-    {
-     "titulo": "Nvidia vuela 31% tras el regreso de Jensen Huang como CEO",
-     "resumen": "El directorio aprobó la vuelta de Huang y la acción tuvo su mejor día desde mayo de 2003, recuperando casi US$1 billón de valor de mercado. Analistas advierten que las investigaciones por presunto espionaje chino siguen pesando; los futuros apuntaban a una baja de más de 3% hoy.",
-     "fuente": "CNBC",
-     "fecha": "2026-11-23",
-     "url": "https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html"
     }
    ]
   },
@@ -48,6 +48,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "El S&P 500 tiene su mejor semana en 19 meses con el rebote de la IA",
+     "resumen": "En la media rueda del viernes el S&P 500 subió 1,6% a 7.297 y cerró la semana con +5,6%, la mayor suba semanal desde abril de 2025. El Nasdaq ganó 2,3% y el Dow 1,2%.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-11-27",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-27-215016732.html"
+    },
+    {
      "titulo": "Los futuros de Wall Street saltan tras Acción de Gracias por el rebote tecnológico",
      "resumen": "Los futuros del S&P 500 subían cerca de 2% y los del Nasdaq 100 2,8% el viernes, con el rebote de las acciones ligadas a la IA. El mercado opera media jornada hasta las 13 (hora de Nueva York) y los traders descuentan una suba de tasas de la Fed en diciembre.",
      "fuente": "CNBC",
@@ -60,13 +67,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-11-25",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html"
-    },
-    {
-     "titulo": "El S&P 500 y el Nasdaq caen por el derrumbe de los chips; el Dow sube",
-     "resumen": "El S&P 500 bajó 0,5% a 7.201 y el Nasdaq 1,5%, arrastrados por los semiconductores y una caída de 6% de Nvidia. El Dow, en cambio, subió 0,85% y superó los 50.000 puntos con la rotación hacia acciones de valor.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-11-24",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html"
     }
    ]
   },
@@ -108,15 +108,7 @@
   {
    "ticker": "AMZN",
    "nombre": "Amazon",
-   "noticias": [
-    {
-     "titulo": "Amazon cae 4% en la venta masiva de tecnológicas",
-     "resumen": "La acción cerró el viernes en US$246,82 (-4,10%), con los inversores evaluando el fuerte gasto en IA y su impacto en márgenes y flujo de caja.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-11-20",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-20-225002397.html"
-    }
-   ]
+   "noticias": []
   },
   {
    "ticker": "AAPL",
@@ -131,25 +123,25 @@
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este viernes 27 de noviembre",
-   "resumen": "El oficial en el Banco Nación arranca a $1.575/$1.625 y el mayorista en $1.601,50. El blue cotiza a $1.680/$1.700, el MEP a $1.663 y el CCL a $1.834.",
+   "titulo": "Dólar hoy: a cuánto cotiza este lunes 30 de noviembre",
+   "resumen": "El oficial en el Banco Nación arranca a $1.575/$1.625 y el mayorista ronda los $1.605. El blue está a $1.675/$1.695.",
+   "fuente": "Ámbito",
+   "fecha": "2026-11-30",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-30-noviembre-n6350620"
+  },
+  {
+   "titulo": "El BCRA retomó las compras y cortó una racha de cuatro ruedas sin sumar divisas",
+   "resumen": "El Central compró USD 61 millones el viernes. El mayorista cerró en $1.605 (+0,2%) y las reservas brutas terminaron en USD 48.698 millones, USD 35 millones menos que el día anterior.",
+   "fuente": "Infobae",
+   "fecha": "2026-11-27",
+   "url": "https://www.infobae.com/economia/2026/11/27/el-banco-central-retomo-la-compra-de-dolares-y-corto-una-racha-de-cuatro-ruedas-consecutivas-sin-sumar-divisas/"
+  },
+  {
+   "titulo": "El mayorista subió otros $25 en la semana, pero el CCL bajó",
+   "resumen": "El dólar mayorista encadenó otra semana en alza, mientras el contado con liquidación retrocedió por la presunta intervención oficial y el efecto Brasil.",
    "fuente": "Ámbito",
    "fecha": "2026-11-27",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-viernes-27-noviembre-n6349912"
-  },
-  {
-   "titulo": "El dólar cedió tras siete subas seguidas y repuntaron acciones y bonos",
-   "resumen": "El mayorista bajó $2,50 a $1.601,50 el jueves, en una rueda de bajo volumen por el feriado en EE.UU. Las reservas cayeron USD 15 millones a USD 48.733 millones, el piso desde el 2 de octubre.",
-   "fuente": "Infobae",
-   "fecha": "2026-11-26",
-   "url": "https://www.infobae.com/economia/2026/11/26/el-dolar-cedio-tras-siete-subas-consecutivas-y-repuntaron-las-acciones-y-los-bonos/"
-  },
-  {
-   "titulo": "El BCRA encadenó cuatro ruedas sin comprar dólares, la pausa más larga del año",
-   "resumen": "El Central no compró divisas por cuarta rueda consecutiva, la pausa más prolongada desde que arrancó el programa de acumulación de reservas. Las compras de noviembre siguen en u$s344 millones.",
-   "fuente": "Ámbito",
-   "fecha": "2026-11-26",
-   "url": "https://www.ambito.com/finanzas/el-bcra-encadeno-cuatro-ruedas-comprar-dolares-ya-es-la-pausa-mas-larga-del-ano-n6349808"
+   "url": "https://www.ambito.com/finanzas/el-dolar-mayorista-encadena-una-nueva-semana-al-alza-mientras-la-brecha-contra-el-ccl-sigue-presion-n6349946"
   }
  ]
 }
