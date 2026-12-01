@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-11-30T08:35-03:00",
+ "actualizado": "2026-12-01T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Huang enfrenta esta semana al Congreso: se espera un trámite duro",
+     "resumen": "El CEO de Nvidia tiene una entrevista a puertas cerradas con comités de la Cámara de Representantes y después una audiencia pública en el Senado. Los legisladores van a preguntar si los chips avanzados de Nvidia llegaron a China pese a los controles de exportación.",
+     "fuente": "CNBC",
+     "fecha": "2026-11-30",
+     "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+    },
     {
      "titulo": "Nvidia cae en la previa mientras Huang se prepara para declarar en el Congreso",
      "resumen": "Los futuros de Wall Street suben por el renovado optimismo con la IA, pero Nvidia va en contra y baja antes de que Jensen Huang declare ante el Congreso de EE.UU.",
@@ -18,13 +25,6 @@
      "fuente": "CNBC",
      "fecha": "2026-11-25",
      "url": "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html"
-    },
-    {
-     "titulo": "Nvidia cae más de 5% y se enfría el rally por la vuelta de Huang",
-     "resumen": "Después de volar 31% el lunes, la acción de Nvidia retrocedió casi 6% el martes. El rally por el regreso de Jensen Huang como CEO se enfrió y volvieron las dudas sobre la salud del negocio de IA.",
-     "fuente": "CNBC",
-     "fecha": "2026-11-24",
-     "url": "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html"
     }
    ]
   },
@@ -48,6 +48,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "Rebotan las acciones de IA, pero el S&P 500 cierra su peor noviembre desde 2008",
+     "resumen": "El S&P 500 subió 0,65% el lunes a 7.345 y el Nasdaq 1,5% de la mano de la tecnología. Aun así, el S&P cayó 3,1% en noviembre, su tercer mes en baja, y el Nasdaq 3,8%.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-11-30",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html"
+    },
+    {
      "titulo": "El S&P 500 tiene su mejor semana en 19 meses con el rebote de la IA",
      "resumen": "En la media rueda del viernes el S&P 500 subió 1,6% a 7.297 y cerró la semana con +5,6%, la mayor suba semanal desde abril de 2025. El Nasdaq ganó 2,3% y el Dow 1,2%.",
      "fuente": "Yahoo Finance",
@@ -60,13 +67,6 @@
      "fuente": "CNBC",
      "fecha": "2026-11-27",
      "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
-    },
-    {
-     "titulo": "Wall Street recorta pérdidas: el S&P 500 cede 0,25% tras llegar a caer 3%",
-     "resumen": "El S&P 500 cerró en 7.182 y el Nasdaq perdió 0,6%, pero en el día llegaron a caer 3,2% y 4,6% por la venta de chips, nuevos aranceles de 20% y un PCE de octubre más alto. El Dow subió 0,33%. El jueves no opera por Acción de Gracias y el viernes cierra temprano.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-11-25",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html"
     }
    ]
   },
@@ -123,25 +123,25 @@
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este lunes 30 de noviembre",
-   "resumen": "El oficial en el Banco Nación arranca a $1.575/$1.625 y el mayorista ronda los $1.605. El blue está a $1.675/$1.695.",
+   "titulo": "Dólar hoy: a cuánto cotiza este martes 1 de diciembre",
+   "resumen": "El mayorista arranca en $1.610 y el blue cotiza a $1.675/$1.695. El MEP está en $1.656,65 y el CCL en $1.754,87.",
    "fuente": "Ámbito",
-   "fecha": "2026-11-30",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-30-noviembre-n6350620"
+   "fecha": "2026-12-01",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-1-diciembre-n6351049"
   },
   {
-   "titulo": "El BCRA retomó las compras y cortó una racha de cuatro ruedas sin sumar divisas",
-   "resumen": "El Central compró USD 61 millones el viernes. El mayorista cerró en $1.605 (+0,2%) y las reservas brutas terminaron en USD 48.698 millones, USD 35 millones menos que el día anterior.",
+   "titulo": "El BCRA hizo la mayor compra del mes y sumó más de USD 500 millones en noviembre",
+   "resumen": "El Central compró USD 112 millones el lunes, la mayor compra desde el 15 de octubre. Las reservas brutas cayeron USD 1.262 millones por movimientos de fin de mes y cerraron noviembre en USD 47.436 millones.",
    "fuente": "Infobae",
-   "fecha": "2026-11-27",
-   "url": "https://www.infobae.com/economia/2026/11/27/el-banco-central-retomo-la-compra-de-dolares-y-corto-una-racha-de-cuatro-ruedas-consecutivas-sin-sumar-divisas/"
+   "fecha": "2026-11-30",
+   "url": "https://www.infobae.com/economia/2026/11/30/el-banco-central-concreto-la-mayor-compra-de-dolares-del-mes-y-sumo-mas-de-usd-500-millones-en-noviembre/"
   },
   {
-   "titulo": "El mayorista subió otros $25 en la semana, pero el CCL bajó",
-   "resumen": "El dólar mayorista encadenó otra semana en alza, mientras el contado con liquidación retrocedió por la presunta intervención oficial y el efecto Brasil.",
-   "fuente": "Ámbito",
-   "fecha": "2026-11-27",
-   "url": "https://www.ambito.com/finanzas/el-dolar-mayorista-encadena-una-nueva-semana-al-alza-mientras-la-brecha-contra-el-ccl-sigue-presion-n6349946"
+   "titulo": "El dólar subió 5% en noviembre y duplicó la inflación proyectada",
+   "resumen": "El mayorista cerró en $1.610, unos cinco pesos más que el viernes y en máximo nominal. En el mes subió cerca de 5%, el doble de la inflación que se espera para noviembre.",
+   "fuente": "Infobae",
+   "fecha": "2026-11-30",
+   "url": "https://www.infobae.com/economia/2026/11/30/el-dolar-subio-5-en-noviembre-y-duplico-a-la-inflacion-proyectada-para-el-mes/"
   }
  ]
 }
