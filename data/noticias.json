@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T08:35-03:00",
+ "actualizado": "2026-12-01T09:15-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
@@ -119,6 +119,33 @@
    "ticker": "SNDK",
    "nombre": "Sandisk",
    "noticias": []
+  },
+  {
+   "ticker": "IBIT",
+   "nombre": "iShares Bitcoin Trust",
+   "noticias": [
+    {
+     "titulo": "Bitcoin cierra su peor mes desde 2022",
+     "resumen": "Bitcoin terminó noviembre con su peor desempeño mensual desde junio de 2022, cotizando en torno a los US$60.000. Los ETF de bitcoin al contado tuvieron fuertes salidas de fondos en el mes.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-11-30",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-closes-worst-month-since-145300033.html"
+    },
+    {
+     "titulo": "Bitcoin vuelve a superar los US$60.000 tras la caída por la advertencia de Anthropic",
+     "resumen": "Bitcoin perforó brevemente los US$60.000 después de una advertencia de Anthropic sobre criptografía y luego se recuperó por encima de ese nivel.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-11-30",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-above-60k-falling-063103813.html"
+    },
+    {
+     "titulo": "Venta de bitcoin: las cripto vuelven a fallar como 'oro digital' y caen junto con las acciones",
+     "resumen": "Bitcoin bajó de los US$60.000, su nivel más bajo desde julio, y se movió en la misma dirección que la bolsa en vez de funcionar como refugio.",
+     "fuente": "CNBC",
+     "fecha": "2026-11-20",
+     "url": "https://www.cnbc.com/2026/11/20/bitcoin-price-gold-market-hedge.html"
+    }
+   ]
   }
  ],
  "dolar": [
