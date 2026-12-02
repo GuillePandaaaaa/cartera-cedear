@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-01T09:15-03:00",
+ "actualizado": "2026-12-02T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Huang admitió que chips de Nvidia fueron desviados a China, según legisladores",
+     "resumen": "Tras la declaración a puertas cerradas de Jensen Huang ante comités de la Cámara de Representantes, legisladores dijeron que el CEO reconoció que algunos chips de Nvidia terminaron en China. El jueves declara en público ante el Senado.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-02",
+     "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+    },
     {
      "titulo": "Huang enfrenta esta semana al Congreso: se espera un trámite duro",
      "resumen": "El CEO de Nvidia tiene una entrevista a puertas cerradas con comités de la Cámara de Representantes y después una audiencia pública en el Senado. Los legisladores van a preguntar si los chips avanzados de Nvidia llegaron a China pese a los controles de exportación.",
@@ -18,13 +25,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-11-30",
      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-102127976.html"
-    },
-    {
-     "titulo": "Nvidia encabeza la venta de tecnológicas y se diluye el rally por Huang",
-     "resumen": "Las tecnológicas se hundieron el miércoles, aunque cerraron lejos de los mínimos. Nvidia lideró la caída del sector de chips al volver las dudas sobre la IA, mientras se desinflaba el rally por el regreso de Huang.",
-     "fuente": "CNBC",
-     "fecha": "2026-11-25",
-     "url": "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html"
     }
    ]
   },
@@ -36,7 +36,15 @@
   {
    "ticker": "MSFT",
    "nombre": "Microsoft",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Microsoft cae 1,8% después de que Amazon apunte contra Office con apps de IA",
+     "resumen": "La acción bajó cerca de 1,8% después de que AWS presentara en re:Invent alternativas con IA a Word, Excel y PowerPoint, que compiten de forma directa con Office.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-01",
+     "url": "https://sg.finance.yahoo.com/news/microsoft-stocks-slip-1-77-181547213.html"
+    }
+   ]
   },
   {
    "ticker": "PG",
@@ -47,6 +55,13 @@
    "ticker": "SPY",
    "nombre": "S&P 500 (ETF)",
    "noticias": [
+    {
+     "titulo": "Wall Street cierra en alza mientras se estabiliza el trade de la IA",
+     "resumen": "El S&P 500 subió 0,81% a 7.404 y el Nasdaq 1,31% el martes, con Nvidia y otras acciones ligadas a la IA extendiendo su recuperación tras la venta reciente. El Dow ganó 0,22%.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-01",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
+    },
     {
      "titulo": "Rebotan las acciones de IA, pero el S&P 500 cierra su peor noviembre desde 2008",
      "resumen": "El S&P 500 subió 0,65% el lunes a 7.345 y el Nasdaq 1,5% de la mano de la tecnología. Aun así, el S&P cayó 3,1% en noviembre, su tercer mes en baja, y el Nasdaq 3,8%.",
@@ -60,13 +75,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-11-27",
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-27-215016732.html"
-    },
-    {
-     "titulo": "Los futuros de Wall Street saltan tras Acción de Gracias por el rebote tecnológico",
-     "resumen": "Los futuros del S&P 500 subían cerca de 2% y los del Nasdaq 100 2,8% el viernes, con el rebote de las acciones ligadas a la IA. El mercado opera media jornada hasta las 13 (hora de Nueva York) y los traders descuentan una suba de tasas de la Fed en diciembre.",
-     "fuente": "CNBC",
-     "fecha": "2026-11-27",
-     "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
     }
    ]
   },
@@ -137,38 +145,31 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-11-30",
      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-above-60k-falling-063103813.html"
-    },
-    {
-     "titulo": "Venta de bitcoin: las cripto vuelven a fallar como 'oro digital' y caen junto con las acciones",
-     "resumen": "Bitcoin bajó de los US$60.000, su nivel más bajo desde julio, y se movió en la misma dirección que la bolsa en vez de funcionar como refugio.",
-     "fuente": "CNBC",
-     "fecha": "2026-11-20",
-     "url": "https://www.cnbc.com/2026/11/20/bitcoin-price-gold-market-hedge.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este martes 1 de diciembre",
-   "resumen": "El mayorista arranca en $1.610 y el blue cotiza a $1.675/$1.695. El MEP está en $1.656,65 y el CCL en $1.754,87.",
+   "titulo": "Dólar hoy: a cuánto cotiza este miércoles 2 de diciembre",
+   "resumen": "El oficial en el Banco Nación arranca a $1.590/$1.640 y el mayorista en $1.617. El blue cotiza a $1.645/$1.665, el MEP a $1.657,79 y el CCL a $1.751,89.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-02",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-2-diciembre-n6351515"
+  },
+  {
+   "titulo": "El BCRA arrancó diciembre sin comprar dólares, pero las reservas se acercaron a u$s50.000 millones",
+   "resumen": "El Central no compró divisas el martes. El mayorista cerró en $1.617, un máximo nominal, y las reservas subieron unos u$s1.937 millones a u$s49.373 millones.",
    "fuente": "Ámbito",
    "fecha": "2026-12-01",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-1-diciembre-n6351049"
+   "url": "https://www.ambito.com/finanzas/el-bcra-arranco-diciembre-comprar-dolares-pero-las-reservas-volvieron-acercarse-los-us50000-millones-n6351414"
   },
   {
-   "titulo": "El BCRA hizo la mayor compra del mes y sumó más de USD 500 millones en noviembre",
-   "resumen": "El Central compró USD 112 millones el lunes, la mayor compra desde el 15 de octubre. Las reservas brutas cayeron USD 1.262 millones por movimientos de fin de mes y cerraron noviembre en USD 47.436 millones.",
+   "titulo": "A cuánto puede subir el dólar en diciembre sin que intervenga el Gobierno",
+   "resumen": "Con la nueva banda cambiaria, el techo a partir del cual el BCRA vende dólares va a llegar a $2.032,88 al 31 de diciembre.",
    "fuente": "Infobae",
-   "fecha": "2026-11-30",
-   "url": "https://www.infobae.com/economia/2026/11/30/el-banco-central-concreto-la-mayor-compra-de-dolares-del-mes-y-sumo-mas-de-usd-500-millones-en-noviembre/"
-  },
-  {
-   "titulo": "El dólar subió 5% en noviembre y duplicó la inflación proyectada",
-   "resumen": "El mayorista cerró en $1.610, unos cinco pesos más que el viernes y en máximo nominal. En el mes subió cerca de 5%, el doble de la inflación que se espera para noviembre.",
-   "fuente": "Infobae",
-   "fecha": "2026-11-30",
-   "url": "https://www.infobae.com/economia/2026/11/30/el-dolar-subio-5-en-noviembre-y-duplico-a-la-inflacion-proyectada-para-el-mes/"
+   "fecha": "2026-12-02",
+   "url": "https://www.infobae.com/economia/2026/12/02/a-cuanto-puede-subir-el-dolar-en-diciembre-sin-que-intervenga-el-gobierno-segun-la-nueva-banda-cambiaria/"
   }
  ]
 }
