@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-02T08:35-03:00",
+ "actualizado": "2026-12-03T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Huang: 'No creía que Megaspeed estuviera desviando chips a China'",
+     "resumen": "En su testimonio escrito, previo a la audiencia pública de hoy en el Senado, el CEO de Nvidia sostuvo que no vendió chips restringidos a clientes que creyera que los desviaban a China. Así responde a lo que dijeron legisladores tras la sesión a puertas cerradas del martes.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-03",
+     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+    },
     {
      "titulo": "Huang admitió que chips de Nvidia fueron desviados a China, según legisladores",
      "resumen": "Tras la declaración a puertas cerradas de Jensen Huang ante comités de la Cámara de Representantes, legisladores dijeron que el CEO reconoció que algunos chips de Nvidia terminaron en China. El jueves declara en público ante el Senado.",
@@ -18,13 +25,6 @@
      "fuente": "CNBC",
      "fecha": "2026-11-30",
      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
-    },
-    {
-     "titulo": "Nvidia cae en la previa mientras Huang se prepara para declarar en el Congreso",
-     "resumen": "Los futuros de Wall Street suben por el renovado optimismo con la IA, pero Nvidia va en contra y baja antes de que Jensen Huang declare ante el Congreso de EE.UU.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-11-30",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-102127976.html"
     }
    ]
   },
@@ -56,6 +56,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "Wall Street cierra mixto: Nvidia pesa sobre el Nasdaq",
+     "resumen": "El S&P 500 quedó casi plano en 7.401 y el Nasdaq perdió 0,4% por la baja de Nvidia y otras acciones de IA. El Dow subió 0,6% con rotación hacia sectores defensivos, mientras el mercado mira la decisión de la Fed.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-02",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slip-ai-rebound-105440990.html"
+    },
+    {
      "titulo": "Wall Street cierra en alza mientras se estabiliza el trade de la IA",
      "resumen": "El S&P 500 subió 0,81% a 7.404 y el Nasdaq 1,31% el martes, con Nvidia y otras acciones ligadas a la IA extendiendo su recuperación tras la venta reciente. El Dow ganó 0,22%.",
      "fuente": "Yahoo Finance",
@@ -68,13 +75,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-11-30",
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html"
-    },
-    {
-     "titulo": "El S&P 500 tiene su mejor semana en 19 meses con el rebote de la IA",
-     "resumen": "En la media rueda del viernes el S&P 500 subió 1,6% a 7.297 y cerró la semana con +5,6%, la mayor suba semanal desde abril de 2025. El Nasdaq ganó 2,3% y el Dow 1,2%.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-11-27",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-27-215016732.html"
     }
    ]
   },
@@ -133,6 +133,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin no logra sostener los US$60.000 y queda afuera del rebote de riesgo",
+     "resumen": "Bitcoin llegó a caer 1,9% a US$59.178 el miércoles y no acompañó la recuperación de otros activos de riesgo, presionado por la suba de los rendimientos del Tesoro y la expectativa de una Fed más dura.",
+     "fuente": "Bloomberg",
+     "fecha": "2026-12-02",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters"
+    },
+    {
      "titulo": "Bitcoin cierra su peor mes desde 2022",
      "resumen": "Bitcoin terminó noviembre con su peor desempeño mensual desde junio de 2022, cotizando en torno a los US$60.000. Los ETF de bitcoin al contado tuvieron fuertes salidas de fondos en el mes.",
      "fuente": "Yahoo Finance",
@@ -151,25 +158,25 @@
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este miércoles 2 de diciembre",
-   "resumen": "El oficial en el Banco Nación arranca a $1.590/$1.640 y el mayorista en $1.617. El blue cotiza a $1.645/$1.665, el MEP a $1.657,79 y el CCL a $1.751,89.",
+   "titulo": "Dólar hoy: a cuánto cotiza este jueves 3 de diciembre",
+   "resumen": "El mayorista arranca en $1.615 y el MEP en $1.659,96. El CCL cotiza a $1.759,10.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-03",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-jueves-3-diciembre-n6351986"
+  },
+  {
+   "titulo": "El BCRA retomó las compras a ritmo moderado y ya suma más de u$s16.500 millones en el año",
+   "resumen": "El Central compró USD 38 millones el miércoles y acumula USD 16.519 millones en 2026. Las reservas brutas cayeron USD 570 millones, a USD 48.803 millones.",
    "fuente": "Ámbito",
    "fecha": "2026-12-02",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-2-diciembre-n6351515"
+   "url": "https://www.ambito.com/finanzas/el-bcra-retomo-las-compras-ritmo-moderado-y-ya-acumulo-mas-us16500-millones-el-ano-n6351882"
   },
   {
-   "titulo": "El BCRA arrancó diciembre sin comprar dólares, pero las reservas se acercaron a u$s50.000 millones",
-   "resumen": "El Central no compró divisas el martes. El mayorista cerró en $1.617, un máximo nominal, y las reservas subieron unos u$s1.937 millones a u$s49.373 millones.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-01",
-   "url": "https://www.ambito.com/finanzas/el-bcra-arranco-diciembre-comprar-dolares-pero-las-reservas-volvieron-acercarse-los-us50000-millones-n6351414"
-  },
-  {
-   "titulo": "A cuánto puede subir el dólar en diciembre sin que intervenga el Gobierno",
-   "resumen": "Con la nueva banda cambiaria, el techo a partir del cual el BCRA vende dólares va a llegar a $2.032,88 al 31 de diciembre.",
+   "titulo": "El dólar tuvo una leve baja después de tres subas seguidas",
+   "resumen": "El mayorista cerró en $1.615, $2 menos que el martes, y sigue lejos del techo de la banda cambiaria, que está en $1.991,91.",
    "fuente": "Infobae",
    "fecha": "2026-12-02",
-   "url": "https://www.infobae.com/economia/2026/12/02/a-cuanto-puede-subir-el-dolar-en-diciembre-sin-que-intervenga-el-gobierno-segun-la-nueva-banda-cambiaria/"
+   "url": "https://www.infobae.com/economia/2026/12/02/el-dolar-oficial-subio-por-tercer-dia-consecutivo-y-marco-un-nuevo-maximo/"
   }
  ]
 }
