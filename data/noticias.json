@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-03T08:35-03:00",
+ "actualizado": "2026-12-04T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "En el Senado, Huang reconoció que se contrabandean computadoras con chips de Nvidia",
+     "resumen": "En la audiencia pública del Senado, Jensen Huang dijo que cree que se están contrabandeando computadoras con chips de Nvidia. Los senadores lo cuestionaron por los controles para evitar desvíos a China y por la falta de un plan de sucesión.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-03",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-slip-ahead-huang-124938188.html"
+    },
     {
      "titulo": "Huang: 'No creía que Megaspeed estuviera desviando chips a China'",
      "resumen": "En su testimonio escrito, previo a la audiencia pública de hoy en el Senado, el CEO de Nvidia sostuvo que no vendió chips restringidos a clientes que creyera que los desviaban a China. Así responde a lo que dijeron legisladores tras la sesión a puertas cerradas del martes.",
@@ -18,13 +25,6 @@
      "fuente": "CNBC",
      "fecha": "2026-12-02",
      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
-    },
-    {
-     "titulo": "Huang enfrenta esta semana al Congreso: se espera un trámite duro",
-     "resumen": "El CEO de Nvidia tiene una entrevista a puertas cerradas con comités de la Cámara de Representantes y después una audiencia pública en el Senado. Los legisladores van a preguntar si los chips avanzados de Nvidia llegaron a China pese a los controles de exportación.",
-     "fuente": "CNBC",
-     "fecha": "2026-11-30",
-     "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
     }
    ]
   },
@@ -37,6 +37,13 @@
    "ticker": "MSFT",
    "nombre": "Microsoft",
    "noticias": [
+    {
+     "titulo": "Se acerca el plazo de la oferta de retiro voluntario de Microsoft para 60.000 empleados",
+     "resumen": "Microsoft ofreció retiros voluntarios a unos 60.000 empleados de EE.UU., Canadá, India y Reino Unido. Los de EE.UU. tienen hasta el 9 de diciembre para aceptar.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-03",
+     "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
+    },
     {
      "titulo": "Microsoft cae 1,8% después de que Amazon apunte contra Office con apps de IA",
      "resumen": "La acción bajó cerca de 1,8% después de que AWS presentara en re:Invent alternativas con IA a Word, Excel y PowerPoint, que compiten de forma directa con Office.",
@@ -56,6 +63,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "El S&P 500 y el Nasdaq suben apenas; el Dow cae, con Nvidia y bitcoin en el foco",
+     "resumen": "El S&P 500 ganó 0,1% a 7.406 y el Nasdaq 0,3%, mientras el Dow perdió 0,2%. Las ciberseguras volaron, Nvidia recortó pérdidas tras la audiencia de Huang y bitcoin se desplomó por una advertencia de la NSA sobre encriptación.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-03",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-220555628.html"
+    },
+    {
      "titulo": "Wall Street cierra mixto: Nvidia pesa sobre el Nasdaq",
      "resumen": "El S&P 500 quedó casi plano en 7.401 y el Nasdaq perdió 0,4% por la baja de Nvidia y otras acciones de IA. El Dow subió 0,6% con rotación hacia sectores defensivos, mientras el mercado mira la decisión de la Fed.",
      "fuente": "Yahoo Finance",
@@ -68,13 +82,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-01",
      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
-    },
-    {
-     "titulo": "Rebotan las acciones de IA, pero el S&P 500 cierra su peor noviembre desde 2008",
-     "resumen": "El S&P 500 subió 0,65% el lunes a 7.345 y el Nasdaq 1,5% de la mano de la tecnología. Aun así, el S&P cayó 3,1% en noviembre, su tercer mes en baja, y el Nasdaq 3,8%.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-11-30",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html"
     }
    ]
   },
@@ -106,7 +113,15 @@
   {
    "ticker": "GOOGL",
    "nombre": "Alphabet",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Apple, Google y Microsoft piden renovar la encriptación ante la amenaza de la IA",
+     "resumen": "Las tres compañías, junto con otras cinco tecnológicas, instaron a las empresas a actualizar su encriptación por riesgos de seguridad ligados a la IA. Las agencias federales aclararon que no hay una amenaza inmediata.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-02",
+     "url": "https://finance.yahoo.com/technology/ai/articles/apple-google-microsoft-urge-encryption-151928005.html"
+    }
+   ]
   },
   {
    "ticker": "MDLZ",
@@ -116,12 +131,28 @@
   {
    "ticker": "AMZN",
    "nombre": "Amazon",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Amazon coloca US$13.000 millones en bonos convertibles para financiar IA",
+     "resumen": "Amazon se sumó a la ola de grandes tecnológicas que salen a buscar fondos para gastar en inteligencia artificial, con una emisión de bonos convertibles por US$13.000 millones.",
+     "fuente": "Bloomberg",
+     "fecha": "2026-12-02",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-deal-adds-to-big-tech-s-486-billion-equity-raising-spree"
+    }
+   ]
   },
   {
    "ticker": "AAPL",
    "nombre": "Apple",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Apple, Google y Microsoft piden renovar la encriptación ante la amenaza de la IA",
+     "resumen": "Las tres compañías, junto con otras cinco tecnológicas, instaron a las empresas a actualizar su encriptación por riesgos de seguridad ligados a la IA. Las agencias federales aclararon que no hay una amenaza inmediata.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-02",
+     "url": "https://finance.yahoo.com/technology/ai/articles/apple-google-microsoft-urge-encryption-151928005.html"
+    }
+   ]
   },
   {
    "ticker": "SNDK",
@@ -132,6 +163,13 @@
    "ticker": "IBIT",
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
+    {
+     "titulo": "Bitcoin cae a su menor nivel en 28 meses por temores sobre la IA y las tasas",
+     "resumen": "Bitcoin perforó los US$54.000 el jueves y quedó en mínimos desde 2024, después de que la NSA instara a acelerar la migración a criptografía post-cuántica. También pesa la posible suba de tasas de la Fed del 9 de diciembre.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-03",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-28-month-low-130700623.html"
+    },
     {
      "titulo": "Bitcoin no logra sostener los US$60.000 y queda afuera del rebote de riesgo",
      "resumen": "Bitcoin llegó a caer 1,9% a US$59.178 el miércoles y no acompañó la recuperación de otros activos de riesgo, presionado por la suba de los rendimientos del Tesoro y la expectativa de una Fed más dura.",
@@ -145,38 +183,31 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-11-30",
      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-closes-worst-month-since-145300033.html"
-    },
-    {
-     "titulo": "Bitcoin vuelve a superar los US$60.000 tras la caída por la advertencia de Anthropic",
-     "resumen": "Bitcoin perforó brevemente los US$60.000 después de una advertencia de Anthropic sobre criptografía y luego se recuperó por encima de ese nivel.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-11-30",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-above-60k-falling-063103813.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este jueves 3 de diciembre",
-   "resumen": "El mayorista arranca en $1.615 y el MEP en $1.659,96. El CCL cotiza a $1.759,10.",
+   "titulo": "Dólar hoy: a cuánto cotiza este viernes 4 de diciembre",
+   "resumen": "El oficial en el Banco Nación arranca a $1.595/$1.645 y el mayorista en $1.618. El blue está a $1.665, el MEP ronda los $1.657 y el CCL los $1.741.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-04",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-viernes-4-diciembre-n6352431"
+  },
+  {
+   "titulo": "El BCRA compró casi u$s100 millones en diciembre y las reservas volvieron a superar los u$s49.000 millones",
+   "resumen": "El Central compró u$s61 millones el jueves y suma u$s99 millones en las tres primeras ruedas del mes. Las reservas subieron USD 363 millones, a USD 49.166 millones.",
    "fuente": "Ámbito",
    "fecha": "2026-12-03",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-jueves-3-diciembre-n6351986"
+   "url": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us100-millones-el-mes-y-las-reservas-volvieron-superar-los-us49000-millones-n6352342"
   },
   {
-   "titulo": "El BCRA retomó las compras a ritmo moderado y ya suma más de u$s16.500 millones en el año",
-   "resumen": "El Central compró USD 38 millones el miércoles y acumula USD 16.519 millones en 2026. Las reservas brutas cayeron USD 570 millones, a USD 48.803 millones.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-02",
-   "url": "https://www.ambito.com/finanzas/el-bcra-retomo-las-compras-ritmo-moderado-y-ya-acumulo-mas-us16500-millones-el-ano-n6351882"
-  },
-  {
-   "titulo": "El dólar tuvo una leve baja después de tres subas seguidas",
-   "resumen": "El mayorista cerró en $1.615, $2 menos que el martes, y sigue lejos del techo de la banda cambiaria, que está en $1.991,91.",
-   "fuente": "Infobae",
-   "fecha": "2026-12-02",
-   "url": "https://www.infobae.com/economia/2026/12/02/el-dolar-oficial-subio-por-tercer-dia-consecutivo-y-marco-un-nuevo-maximo/"
+   "titulo": "Pese a la intervención oficial, el mayorista subió y el BCRA salió a comprar",
+   "resumen": "El mayorista cerró en alza el jueves mientras el BCRA compraba divisas. Los operadores esperan una semana de menos actividad por los feriados y no descartan nuevas intervenciones.",
+   "fuente": "El Cronista",
+   "fecha": "2026-12-03",
+   "url": "https://www.cronista.com/finanzas-mercados/la-presion-cambiaria-se-contuvo-pero-el-mayorista-subio-cuantos-dolares-compro-el-bcra-y-que-esperar/"
   }
  ]
 }
