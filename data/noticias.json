@@ -1,30 +1,30 @@
 {
- "actualizado": "2026-12-04T08:35-03:00",
+ "actualizado": "2026-12-07T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
     {
+     "titulo": "Nvidia cae tras un hackeo en Corea del Sur vinculado a una falla de sus GPU",
+     "resumen": "La acción bajó 2% en la operatoria nocturna del domingo, después de que el operador estatal de centros de datos de Corea del Sur atribuyera un ciberataque a vulnerabilidades de procesadores de IA de Nvidia. El jueves Huang vuelve a declarar en el Congreso.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-06",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-slips-south-korean-cloud-070515900.html"
+    },
+    {
+     "titulo": "Tecnológicas en baja: Nvidia demora su balance trimestral y preocupan los ingresos de la IA",
+     "resumen": "Nvidia llegó a caer 9,3% a US$136,51 el viernes, después de no presentar a tiempo su informe trimestral (10-Q) ante la SEC por debilidades en sus controles internos. También pesó un reporte de que los ingresos de OpenAI vienen por debajo de lo previsto.",
+     "fuente": "Bloomberg",
+     "fecha": "2026-12-04",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors"
+    },
+    {
      "titulo": "En el Senado, Huang reconoció que se contrabandean computadoras con chips de Nvidia",
      "resumen": "En la audiencia pública del Senado, Jensen Huang dijo que cree que se están contrabandeando computadoras con chips de Nvidia. Los senadores lo cuestionaron por los controles para evitar desvíos a China y por la falta de un plan de sucesión.",
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-03",
      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-slip-ahead-huang-124938188.html"
-    },
-    {
-     "titulo": "Huang: 'No creía que Megaspeed estuviera desviando chips a China'",
-     "resumen": "En su testimonio escrito, previo a la audiencia pública de hoy en el Senado, el CEO de Nvidia sostuvo que no vendió chips restringidos a clientes que creyera que los desviaban a China. Así responde a lo que dijeron legisladores tras la sesión a puertas cerradas del martes.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-03",
-     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
-    },
-    {
-     "titulo": "Huang admitió que chips de Nvidia fueron desviados a China, según legisladores",
-     "resumen": "Tras la declaración a puertas cerradas de Jensen Huang ante comités de la Cámara de Representantes, legisladores dijeron que el CEO reconoció que algunos chips de Nvidia terminaron en China. El jueves declara en público ante el Senado.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-02",
-     "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
     }
    ]
   },
@@ -63,25 +63,25 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "Semana clave: reunión de la Fed, balances de chips y más coletazos de Nvidia",
+     "resumen": "El mercado espera que la Fed suba la tasa el miércoles 9 y mira las proyecciones para 2027, además de los balances de empresas de chips y las novedades de Nvidia.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-07",
+     "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
+    },
+    {
+     "titulo": "Wall Street se hunde por la venta de IA y un dato de empleo flojo",
+     "resumen": "El S&P 500 cayó 1,47% a 7.297 y el Nasdaq 2,37% el viernes. EE.UU. perdió 6.000 empleos en noviembre contra los 90.000 que se esperaban, aunque el mercado sigue descontando una suba de tasas de la Fed.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-04",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
+    {
      "titulo": "El S&P 500 y el Nasdaq suben apenas; el Dow cae, con Nvidia y bitcoin en el foco",
      "resumen": "El S&P 500 ganó 0,1% a 7.406 y el Nasdaq 0,3%, mientras el Dow perdió 0,2%. Las acciones de ciberseguridad volaron, Nvidia recortó pérdidas tras la audiencia de Huang y bitcoin se desplomó por una advertencia de la NSA sobre encriptación.",
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-03",
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-220555628.html"
-    },
-    {
-     "titulo": "Wall Street cierra mixto: Nvidia pesa sobre el Nasdaq",
-     "resumen": "El S&P 500 quedó casi plano en 7.401 y el Nasdaq perdió 0,4% por la baja de Nvidia y otras acciones de IA. El Dow subió 0,6% con rotación hacia sectores defensivos, mientras el mercado mira la decisión de la Fed.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-02",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slip-ai-rebound-105440990.html"
-    },
-    {
-     "titulo": "Wall Street cierra en alza mientras se estabiliza el trade de la IA",
-     "resumen": "El S&P 500 subió 0,81% a 7.404 y el Nasdaq 1,31% el martes, con Nvidia y otras acciones ligadas a la IA extendiendo su recuperación tras la venta reciente. El Dow ganó 0,22%.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-01",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
     }
    ]
   },
@@ -164,50 +164,50 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin se estabiliza después de las aclaraciones sobre la amenaza de la IA a la encriptación",
+     "resumen": "Bitcoin llegó a subir 8,3% el domingo y rondaba los US$47.000, después de que OpenAI y Anthropic bajaran el tono sobre el riesgo inmediato de las vulnerabilidades criptográficas.",
+     "fuente": "Bloomberg",
+     "fecha": "2026-12-06",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/bitcoin-steadies-after-reassurances-over-ai-encryption-threats"
+    },
+    {
+     "titulo": "Bitcoin toca US$40.833, su precio más bajo desde enero de 2024",
+     "resumen": "El sábado bitcoin se desplomó hasta US$40.833 en Binance y después se recuperó a la zona de US$43.289, en medio de los temores por la IA y la computación cuántica.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-05",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-40-833-lowest-213530317.html"
+    },
+    {
      "titulo": "Bitcoin cae a su menor nivel en 28 meses por temores sobre la IA y las tasas",
      "resumen": "Bitcoin perforó los US$54.000 el jueves y quedó en mínimos desde 2024, después de que la NSA instara a acelerar la migración a criptografía post-cuántica. También pesa la posible suba de tasas de la Fed del 9 de diciembre.",
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-03",
      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-28-month-low-130700623.html"
-    },
-    {
-     "titulo": "Bitcoin no logra sostener los US$60.000 y queda afuera del rebote de riesgo",
-     "resumen": "Bitcoin llegó a caer 1,9% a US$59.178 el miércoles y no acompañó la recuperación de otros activos de riesgo, presionado por la suba de los rendimientos del Tesoro y la expectativa de una Fed más dura.",
-     "fuente": "Bloomberg",
-     "fecha": "2026-12-02",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters"
-    },
-    {
-     "titulo": "Bitcoin cierra su peor mes desde 2022",
-     "resumen": "Bitcoin terminó noviembre con su peor desempeño mensual desde junio de 2022, cotizando en torno a los US$60.000. Los ETF de bitcoin al contado tuvieron fuertes salidas de fondos en el mes.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-11-30",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-closes-worst-month-since-145300033.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este viernes 4 de diciembre",
-   "resumen": "El oficial en el Banco Nación arranca a $1.595/$1.645 y el mayorista en $1.618. El blue está a $1.665, el MEP ronda los $1.657 y el CCL los $1.741.",
+   "titulo": "Dólar hoy: a cuánto cotiza este lunes 7 de diciembre",
+   "resumen": "El oficial en el Banco Nación arranca a $1.595/$1.645 y el mayorista en $1.621. El blue está a $1.640/$1.660, el MEP a $1.660,57 y el CCL a $1.751,98.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-07",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-7-diciembre-n6353203"
+  },
+  {
+   "titulo": "El BCRA compró casi u$s250 millones en la semana, el mayor monto desde octubre",
+   "resumen": "El Central compró USD 30 millones el viernes y cerró la primera semana de diciembre con USD 241 millones. Las reservas subieron u$s85 millones, a u$s49.251 millones.",
    "fuente": "Ámbito",
    "fecha": "2026-12-04",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-viernes-4-diciembre-n6352431"
+   "url": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us250-millones-la-semana-el-monto-mas-importante-octubre-n6352799"
   },
   {
-   "titulo": "El BCRA compró casi u$s100 millones en diciembre y las reservas volvieron a superar los u$s49.000 millones",
-   "resumen": "El Central compró u$s61 millones el jueves y suma u$s99 millones en las tres primeras ruedas del mes. Las reservas subieron USD 363 millones, a USD 49.166 millones.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-03",
-   "url": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us100-millones-el-mes-y-las-reservas-volvieron-superar-los-us49000-millones-n6352342"
-  },
-  {
-   "titulo": "Pese a la intervención oficial, el mayorista subió y el BCRA salió a comprar",
-   "resumen": "El mayorista cerró en alza el jueves mientras el BCRA compraba divisas. Los operadores esperan una semana de menos actividad por los feriados y no descartan nuevas intervenciones.",
-   "fuente": "El Cronista",
-   "fecha": "2026-12-03",
-   "url": "https://www.cronista.com/finanzas-mercados/la-presion-cambiaria-se-contuvo-pero-el-mayorista-subio-cuantos-dolares-compro-el-bcra-y-que-esperar/"
+   "titulo": "El riesgo país bajó con fuerza y las acciones argentinas rebotaron hasta 8%",
+   "resumen": "Los activos argentinos cerraron la semana con una recuperación de bonos y acciones en Wall Street que hizo bajar con fuerza el riesgo país.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-04",
+   "url": "https://www.infobae.com/economia/2026/12/04/jornada-financiera-el-riesgo-pais-bajo-con-fuerza-y-las-acciones-argentinas-rebotaron-hasta-8-en-wall-street/"
   }
  ]
 }
