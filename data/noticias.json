@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-07T08:35-03:00",
+ "actualizado": "2026-12-08T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Nvidia cae casi 6% por el 10-Q demorado y debilidades en sus controles internos",
+     "resumen": "La acción cerró el lunes en US$130,87, con una baja de 5,7%, después de que Nvidia demorara su informe trimestral y revelara debilidades materiales en sus controles financieros. También pesan la investigación del Departamento de Justicia y las audiencias de Huang.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-07",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-225328092.html"
+    },
     {
      "titulo": "Nvidia cae tras un hackeo en Corea del Sur vinculado a una falla de sus GPU",
      "resumen": "La acción bajó 2% en la operatoria nocturna del domingo, después de que el operador estatal de centros de datos de Corea del Sur atribuyera un ciberataque a vulnerabilidades de procesadores de IA de Nvidia. El jueves Huang vuelve a declarar en el Congreso.",
@@ -18,13 +25,6 @@
      "fuente": "Bloomberg",
      "fecha": "2026-12-04",
      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors"
-    },
-    {
-     "titulo": "En el Senado, Huang reconoció que se contrabandean computadoras con chips de Nvidia",
-     "resumen": "En la audiencia pública del Senado, Jensen Huang dijo que cree que se están contrabandeando computadoras con chips de Nvidia. Los senadores lo cuestionaron por los controles para evitar desvíos a China y por la falta de un plan de sucesión.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-03",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-slip-ahead-huang-124938188.html"
     }
    ]
   },
@@ -63,6 +63,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "Wall Street cae por las dudas sobre la IA; Tesla se hunde 10%",
+     "resumen": "El S&P 500 cayó 1,02% a 7.222 y el Nasdaq 1,5% el lunes, arrastrados por Nvidia y por Tesla, que se hundió 10% después de que se cayera la fusión con SpaceX. El miércoles se conoce la decisión de la Fed.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-07",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
+    },
+    {
      "titulo": "Semana clave: reunión de la Fed, balances de chips y más coletazos de Nvidia",
      "resumen": "El mercado espera que la Fed suba la tasa el miércoles 9 y mira las proyecciones para 2027, además de los balances de empresas de chips y las novedades de Nvidia.",
      "fuente": "Yahoo Finance",
@@ -75,13 +82,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-04",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-    },
-    {
-     "titulo": "El S&P 500 y el Nasdaq suben apenas; el Dow cae, con Nvidia y bitcoin en el foco",
-     "resumen": "El S&P 500 ganó 0,1% a 7.406 y el Nasdaq 0,3%, mientras el Dow perdió 0,2%. Las acciones de ciberseguridad volaron, Nvidia recortó pérdidas tras la audiencia de Huang y bitcoin se desplomó por una advertencia de la NSA sobre encriptación.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-03",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-220555628.html"
     }
    ]
   },
@@ -114,6 +114,13 @@
    "ticker": "GOOGL",
    "nombre": "Alphabet",
    "noticias": [
+    {
+     "titulo": "Alphabet sube 1,6% en un día de baja y Wing amplía su acuerdo con DoorDash",
+     "resumen": "Alphabet fue una de las pocas grandes tecnológicas en alza el lunes. Su unidad de drones Wing amplía su asociación con DoorDash para entregas de comida.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-07",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+    },
     {
      "titulo": "Apple, Google y Microsoft piden renovar la encriptación ante la amenaza de la IA",
      "resumen": "Las tres compañías, junto con otras cinco tecnológicas, instaron a las empresas a actualizar su encriptación por riesgos de seguridad ligados a la IA. Las agencias federales aclararon que no hay una amenaza inmediata.",
@@ -164,6 +171,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin supera brevemente los US$48.000 después de que los laboratorios de IA calmaran el pánico",
+     "resumen": "Bitcoin rebotó el lunes y llegó a pasar los US$48.000, desde el mínimo de unos US$40.900 del sábado. Se espera una operatoria agitada con la Fed en el horizonte.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-07",
+     "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+    },
+    {
      "titulo": "Bitcoin se estabiliza después de las aclaraciones sobre la amenaza de la IA a la encriptación",
      "resumen": "Bitcoin llegó a subir 8,3% el domingo y rondaba los US$47.000, después de que OpenAI y Anthropic bajaran el tono sobre el riesgo inmediato de las vulnerabilidades criptográficas.",
      "fuente": "Bloomberg",
@@ -176,38 +190,31 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-05",
      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-40-833-lowest-213530317.html"
-    },
-    {
-     "titulo": "Bitcoin cae a su menor nivel en 28 meses por temores sobre la IA y las tasas",
-     "resumen": "Bitcoin perforó los US$54.000 el jueves y quedó en mínimos desde 2024, después de que la NSA instara a acelerar la migración a criptografía post-cuántica. También pesa la posible suba de tasas de la Fed del 9 de diciembre.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-03",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-28-month-low-130700623.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este lunes 7 de diciembre",
-   "resumen": "El oficial en el Banco Nación arranca a $1.595/$1.645 y el mayorista en $1.621. El blue está a $1.640/$1.660, el MEP a $1.660,57 y el CCL a $1.751,98.",
+   "titulo": "Dólar hoy: a cuánto cotiza este martes 8 de diciembre",
+   "resumen": "Por el feriado de la Inmaculada Concepción no hay operatoria, así que rigen los valores del cierre del lunes: mayorista en $1.621, blue a $1.640/$1.660, CCL a $1.749,76 y MEP a $1.657,04.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-08",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-8-diciembre-n6353518"
+  },
+  {
+   "titulo": "Reservas: pese a las compras del BCRA, la Argentina cubre apenas el 41% de lo que recomienda el FMI",
+   "resumen": "Aunque el Central viene comprando dólares, las reservas siguen muy por debajo del nivel que el FMI considera adecuado para el país.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-07",
+   "url": "https://www.infobae.com/economia/2026/12/07/reservas-pese-a-las-compras-del-bcra-la-argentina-cubre-apenas-el-41-del-nivel-recomendado-por-el-fmi/"
+  },
+  {
+   "titulo": "Dólar hoy: a cuánto cerró este lunes 7 de diciembre",
+   "resumen": "El mayorista cerró en $1.621 y el oficial del Banco Nación a $1.595/$1.645. El blue terminó en $1.660 para la venta.",
    "fuente": "Ámbito",
    "fecha": "2026-12-07",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-7-diciembre-n6353203"
-  },
-  {
-   "titulo": "El BCRA compró casi u$s250 millones en la semana, el mayor monto desde octubre",
-   "resumen": "El Central compró USD 30 millones el viernes y cerró la primera semana de diciembre con USD 241 millones. Las reservas subieron u$s85 millones, a u$s49.251 millones.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-04",
-   "url": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us250-millones-la-semana-el-monto-mas-importante-octubre-n6352799"
-  },
-  {
-   "titulo": "El riesgo país bajó con fuerza y las acciones argentinas rebotaron hasta 8%",
-   "resumen": "Los activos argentinos cerraron la semana con una recuperación de bonos y acciones en Wall Street que hizo bajar con fuerza el riesgo país.",
-   "fuente": "Infobae",
-   "fecha": "2026-12-04",
-   "url": "https://www.infobae.com/economia/2026/12/04/jornada-financiera-el-riesgo-pais-bajo-con-fuerza-y-las-acciones-argentinas-rebotaron-hasta-8-en-wall-street/"
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-lunes-7-diciembre-n6353411"
   }
  ]
 }
