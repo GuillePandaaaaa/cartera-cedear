@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-09T08:35-03:00",
+ "actualizado": "2026-12-10T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Nvidia presenta su 10-Q demorado: SEC, Justicia y Comercio la investigan",
+     "resumen": "En el informe presentado ayer sobre la hora, Nvidia reveló que la SEC, el Departamento de Justicia y el de Comercio investigan temas ligados a Megaspeed y otros clientes. La acción subía cerca de 1% después del cierre.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-09",
+     "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+    },
     {
      "titulo": "Nvidia demora su 10-Q y dice que no hay que confiar en sus certificaciones de control anteriores",
      "resumen": "Nvidia avisó que necesita más tiempo para presentar el informe del trimestre cerrado el 25 de octubre. También dijo que tres certificaciones de control interno anteriores ya no deben tomarse como válidas, aunque no hay errores materiales en sus resultados. El plazo vence hoy.",
@@ -18,13 +25,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-07",
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-225328092.html"
-    },
-    {
-     "titulo": "Nvidia cae tras un hackeo en Corea del Sur vinculado a una falla de sus GPU",
-     "resumen": "La acción bajó 2% en la operatoria nocturna del domingo, después de que el operador estatal de centros de datos de Corea del Sur atribuyera un ciberataque a vulnerabilidades de procesadores de IA de Nvidia. El jueves Huang vuelve a declarar en el Congreso.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-06",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-slips-south-korean-cloud-070515900.html"
     }
    ]
   },
@@ -37,6 +37,13 @@
    "ticker": "MSFT",
    "nombre": "Microsoft",
    "noticias": [
+    {
+     "titulo": "Microsoft cae más de 3% por mayor escrutinio regulatorio de Azure en Europa",
+     "resumen": "La acción bajó más de 3% el miércoles por el mayor control de los reguladores europeos sobre su negocio de nube Azure, después de haber subido 4% el día anterior.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-09",
+     "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
+    },
     {
      "titulo": "Microsoft sube 4% y lidera el rebote del software",
      "resumen": "Microsoft fue una de las grandes que más subió el martes y sumó unos US$135.000 millones de valor de mercado en un rally del software.",
@@ -63,6 +70,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "La Fed sube la tasa y anticipa dos aumentos más en 2027",
+     "resumen": "La Reserva Federal subió la tasa 0,25 punto, a un rango de 4%-4,25%, por unanimidad y pese a las quejas de Trump. Proyecta dos subas más en 2027. El S&P 500 cerró casi sin cambios en 7.258, después de llegar a caer 1,4%.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-09",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    },
+    {
      "titulo": "Wall Street rebota con la tecnología mientras espera a la Fed",
      "resumen": "El S&P 500 subió 0,48% a 7.257 y el Nasdaq 0,84% el martes, de la mano de las tecnológicas. Hoy la Fed decide la tasa y el mercado espera una suba de 0,25 puntos.",
      "fuente": "Yahoo Finance",
@@ -75,13 +89,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-07",
      "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
-    },
-    {
-     "titulo": "Semana clave: reunión de la Fed, balances de chips y más coletazos de Nvidia",
-     "resumen": "El mercado espera que la Fed suba la tasa el miércoles 9 y mira las proyecciones para 2027, además de los balances de empresas de chips y las novedades de Nvidia.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-07",
-     "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
     }
    ]
   },
@@ -120,13 +127,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-07",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
-    },
-    {
-     "titulo": "Apple, Google y Microsoft piden renovar la encriptación ante la amenaza de la IA",
-     "resumen": "Las tres compañías, junto con otras cinco tecnológicas, instaron a las empresas a actualizar su encriptación por riesgos de seguridad ligados a la IA. Las agencias federales aclararon que no hay una amenaza inmediata.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-02",
-     "url": "https://finance.yahoo.com/technology/ai/articles/apple-google-microsoft-urge-encryption-151928005.html"
     }
    ]
   },
@@ -138,28 +138,12 @@
   {
    "ticker": "AMZN",
    "nombre": "Amazon",
-   "noticias": [
-    {
-     "titulo": "Amazon coloca US$13.000 millones en bonos convertibles para financiar IA",
-     "resumen": "Amazon se sumó a la ola de grandes tecnológicas que salen a buscar fondos para gastar en inteligencia artificial, con una emisión de bonos convertibles por US$13.000 millones.",
-     "fuente": "Bloomberg",
-     "fecha": "2026-12-02",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-deal-adds-to-big-tech-s-486-billion-equity-raising-spree"
-    }
-   ]
+   "noticias": []
   },
   {
    "ticker": "AAPL",
    "nombre": "Apple",
-   "noticias": [
-    {
-     "titulo": "Apple, Google y Microsoft piden renovar la encriptación ante la amenaza de la IA",
-     "resumen": "Las tres compañías, junto con otras cinco tecnológicas, instaron a las empresas a actualizar su encriptación por riesgos de seguridad ligados a la IA. Las agencias federales aclararon que no hay una amenaza inmediata.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-02",
-     "url": "https://finance.yahoo.com/technology/ai/articles/apple-google-microsoft-urge-encryption-151928005.html"
-    }
-   ]
+   "noticias": []
   },
   {
    "ticker": "SNDK",
@@ -170,6 +154,13 @@
    "ticker": "IBIT",
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
+    {
+     "titulo": "Se frena el rebote de bitcoin a US$50.000 porque la Fed anticipa más subas",
+     "resumen": "Bitcoin cayó más de 4,5% y quedó por debajo de US$48.000 el jueves a la mañana, después de que la Fed proyectara dos aumentos de tasa más en 2027.",
+     "fuente": "Bloomberg",
+     "fecha": "2026-12-10",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/bitcoin-s-rebound-to-50-000-falters-as-fed-signals-more-hikes"
+    },
     {
      "titulo": "Bitcoin se estanca en US$47.000 con la Fed en el foco",
      "resumen": "Bitcoin quedó trabado cerca de los US$47.000 mientras el mercado mira las mejoras de encriptación y la decisión de tasas de la Fed.",
@@ -183,31 +174,31 @@
      "fuente": "CNBC",
      "fecha": "2026-12-07",
      "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
-    },
-    {
-     "titulo": "Bitcoin se estabiliza después de las aclaraciones sobre la amenaza de la IA a la encriptación",
-     "resumen": "Bitcoin llegó a subir 8,3% el domingo y rondaba los US$47.000, después de que OpenAI y Anthropic bajaran el tono sobre el riesgo inmediato de las vulnerabilidades criptográficas.",
-     "fuente": "Bloomberg",
-     "fecha": "2026-12-06",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-06/bitcoin-steadies-after-reassurances-over-ai-encryption-threats"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este miércoles 9 de diciembre",
-   "resumen": "El oficial en el Banco Nación arranca a $1.595/$1.645 y el blue a $1.640/$1.660. El MEP ronda los $1.655-$1.657 y el CCL los $1.750.",
+   "titulo": "Dólar hoy: a cuánto opera este jueves 10 de diciembre",
+   "resumen": "El mayorista arranca en $1.625, el MEP en $1.657,88 y el CCL en $1.736,75.",
    "fuente": "Ámbito",
-   "fecha": "2026-12-09",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-9-diciembre-n6353828"
+   "fecha": "2026-12-10",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-jueves-10-diciembre-n6354280"
   },
   {
-   "titulo": "Dólar hoy: a cuánto cerró este martes 8 de diciembre",
-   "resumen": "El oficial del Banco Nación cerró a $1.595/$1.645 y el blue a $1.640/$1.660. El MEP terminó en $1.657,04 y el CCL en $1.749,76, con una brecha de 7,9%.",
+   "titulo": "El riesgo país volvió a superar los 900 puntos y las acciones subieron tras la suba de la Fed",
+   "resumen": "El BCRA compró USD 65 millones el miércoles y las reservas cerraron en USD 49.355 millones. Las acciones argentinas subieron después de la decisión de la Fed.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-09",
+   "url": "https://www.infobae.com/economia/2026/12/09/el-riesgo-pais-volvio-a-superar-los-900-puntos-y-las-acciones-argentinas-subieron-tras-el-aumento-de-tasas-de-la-fed/"
+  },
+  {
+   "titulo": "El dólar blue subió por primera vez en tres ruedas y pasó los $1.670",
+   "resumen": "El blue cerró el miércoles a $1.655/$1.675, su primera suba en tres jornadas.",
    "fuente": "Ámbito",
-   "fecha": "2026-12-08",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-martes-8-diciembre-n6353730"
+   "fecha": "2026-12-09",
+   "url": "https://www.ambito.com/finanzas/el-dolar-blue-anoto-su-primer-incremento-tres-jornadas-y-supero-los-1670-n6354186"
   }
  ]
 }
