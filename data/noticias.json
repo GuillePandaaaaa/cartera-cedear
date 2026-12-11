@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-10T08:35-03:00",
+ "actualizado": "2026-12-11T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Nvidia borra todo lo que ganó con la vuelta de Huang",
+     "resumen": "La acción cayó más de 5% el jueves, tocó un mínimo anual de US$124,50 y cerró en US$125,57, por debajo de donde estaba antes de que Huang volviera como CEO. Ya está más de 40% abajo de su récord de octubre.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-10",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
+    },
     {
      "titulo": "Nvidia presenta su 10-Q demorado: SEC, Justicia y Comercio la investigan",
      "resumen": "En el informe presentado ayer sobre la hora, Nvidia reveló que la SEC, el Departamento de Justicia y el de Comercio investigan temas ligados a Megaspeed y otros clientes. La acción subía cerca de 1% después del cierre.",
@@ -18,13 +25,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-08",
      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html"
-    },
-    {
-     "titulo": "Nvidia cae casi 6% por el 10-Q demorado y debilidades en sus controles internos",
-     "resumen": "La acción cerró el lunes en US$130,87, con una baja de 5,7%, después de que Nvidia demorara su informe trimestral y revelara debilidades materiales en sus controles financieros. También pesan la investigación del Departamento de Justicia y las audiencias de Huang.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-07",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-225328092.html"
     }
    ]
   },
@@ -50,13 +50,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-08",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
-    },
-    {
-     "titulo": "Se acerca el plazo de la oferta de retiro voluntario de Microsoft para 60.000 empleados",
-     "resumen": "Microsoft ofreció retiros voluntarios a unos 60.000 empleados de EE.UU., Canadá, India y Reino Unido. Los de EE.UU. tienen hasta el 9 de diciembre para aceptar.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-03",
-     "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
     }
    ]
   },
@@ -70,6 +63,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "Wall Street se desploma cerca de 3% por la IA y la expectativa de más subas de tasas",
+     "resumen": "El S&P 500 cayó 2,9% a 7.046, su peor día desde el 20 de noviembre, y el Dow perdió 3,1%. La inflación de noviembre fue de 3,7% anual y el mercado teme más subas de la Fed, mientras se suman dudas sobre el financiamiento de la IA.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-10",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+    },
+    {
      "titulo": "La Fed sube la tasa y anticipa dos aumentos más en 2027",
      "resumen": "La Reserva Federal subió la tasa 0,25 punto, a un rango de 4%-4,25%, por unanimidad y pese a las quejas de Trump. Proyecta dos subas más en 2027. El S&P 500 cerró casi sin cambios en 7.258, después de llegar a caer 1,4%.",
      "fuente": "CNBC",
@@ -82,13 +82,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-08",
      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-edge-ai-110211920.html"
-    },
-    {
-     "titulo": "Wall Street cae por las dudas sobre la IA; Tesla se hunde 10%",
-     "resumen": "El S&P 500 cayó 1,02% a 7.222 y el Nasdaq 1,5% el lunes, arrastrados por Nvidia y por Tesla, que se hundió 10% después de que se cayera la fusión con SpaceX. El miércoles se conoce la decisión de la Fed.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-07",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
     }
    ]
   },
@@ -155,6 +148,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin pierde los US$48.000 por la inflación persistente en EE.UU.",
+     "resumen": "Bitcoin llegó a caer 6,24% a US$47.660 el jueves, después de haber operado arriba de US$50.000 el miércoles. El dato de inflación hizo subir los rendimientos del Tesoro.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-10",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48-000-174630180.html"
+    },
+    {
      "titulo": "Se frena el rebote de bitcoin a US$50.000 porque la Fed anticipa más subas",
      "resumen": "Bitcoin cayó más de 4,5% y quedó por debajo de US$48.000 el jueves a la mañana, después de que la Fed proyectara dos aumentos de tasa más en 2027.",
      "fuente": "Bloomberg",
@@ -167,38 +167,31 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-08",
      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebound-stalls-47k-encryption-034522719.html"
-    },
-    {
-     "titulo": "Bitcoin supera brevemente los US$48.000 después de que los laboratorios de IA calmaran el pánico",
-     "resumen": "Bitcoin rebotó el lunes y llegó a pasar los US$48.000, desde el mínimo de unos US$40.900 del sábado. Se espera una operatoria agitada con la Fed en el horizonte.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-07",
-     "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto opera este jueves 10 de diciembre",
-   "resumen": "El mayorista arranca en $1.625, el MEP en $1.657,88 y el CCL en $1.736,75.",
+   "titulo": "Dólar hoy: a cuánto cotiza este viernes 11 de diciembre",
+   "resumen": "El mayorista arranca en $1.628 y el blue a $1.650/$1.670. El CCL está en $1.762,15.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-11",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-viernes-11-diciembre-n6354713"
+  },
+  {
+   "titulo": "El mayorista suma su cuarta suba seguida y queda a un paso de los $1.630",
+   "resumen": "El dólar mayorista cerró el jueves en $1.628, su cuarta suba consecutiva.",
    "fuente": "Ámbito",
    "fecha": "2026-12-10",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-jueves-10-diciembre-n6354280"
+   "url": "https://www.ambito.com/economia/el-dolar-volvio-subir-y-alcanzo-un-nuevo-record-nominal-que-espera-el-mercado-n6354286"
   },
   {
-   "titulo": "El riesgo país volvió a superar los 900 puntos y las acciones subieron tras la suba de la Fed",
-   "resumen": "El BCRA compró USD 65 millones el miércoles y las reservas cerraron en USD 49.355 millones. Las acciones argentinas subieron después de la decisión de la Fed.",
-   "fuente": "Infobae",
-   "fecha": "2026-12-09",
-   "url": "https://www.infobae.com/economia/2026/12/09/el-riesgo-pais-volvio-a-superar-los-900-puntos-y-las-acciones-argentinas-subieron-tras-el-aumento-de-tasas-de-la-fed/"
-  },
-  {
-   "titulo": "El dólar blue subió por primera vez en tres ruedas y pasó los $1.670",
-   "resumen": "El blue cerró el miércoles a $1.655/$1.675, su primera suba en tres jornadas.",
+   "titulo": "Dólar hoy: a cuánto cerró este jueves 10 de diciembre",
+   "resumen": "El oficial del Banco Nación cerró a $1.605/$1.655 y el blue a $1.650/$1.670. El MEP terminó en $1.656,73 y el CCL en $1.752,50.",
    "fuente": "Ámbito",
-   "fecha": "2026-12-09",
-   "url": "https://www.ambito.com/finanzas/el-dolar-blue-anoto-su-primer-incremento-tres-jornadas-y-supero-los-1670-n6354186"
+   "fecha": "2026-12-10",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-10-diciembre-n6354555"
   }
  ]
 }
