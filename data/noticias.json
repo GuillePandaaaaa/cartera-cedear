@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-11T08:35-03:00",
+ "actualizado": "2026-12-14T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Nvidia toca su mínimo de 2026: se evaporaron casi US$2,8 billones desde octubre",
+     "resumen": "La acción cayó a la zona de US$124,65 el viernes, su nivel más bajo del año, y acumula unos US$2,8 billones de valor perdido desde octubre. Su 10-Q demorado reveló investigaciones de la SEC, Justicia y Comercio.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-11",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-2026-low-190000488.html"
+    },
     {
      "titulo": "Nvidia borra todo lo que ganó con la vuelta de Huang",
      "resumen": "La acción cayó más de 5% el jueves, tocó un mínimo anual de US$124,50 y cerró en US$125,57, por debajo de donde estaba antes de que Huang volviera como CEO. Ya está más de 40% abajo de su récord de octubre.",
@@ -18,13 +25,6 @@
      "fuente": "CNBC",
      "fecha": "2026-12-09",
      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
-    },
-    {
-     "titulo": "Nvidia demora su 10-Q y dice que no hay que confiar en sus certificaciones de control anteriores",
-     "resumen": "Nvidia avisó que necesita más tiempo para presentar el informe del trimestre cerrado el 25 de octubre. También dijo que tres certificaciones de control interno anteriores ya no deben tomarse como válidas, aunque no hay errores materiales en sus resultados. El plazo vence hoy.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-08",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html"
     }
    ]
   },
@@ -63,6 +63,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "Wall Street cierra otra semana en baja pese al rebote del viernes",
+     "resumen": "El S&P 500 subió 0,28% a 7.066 el viernes, impulsado por la tecnología y la baja del petróleo, pero en la semana el S&P y el Dow perdieron más de 3%. Es la segunda semana negativa seguida.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-11",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+    },
+    {
      "titulo": "Wall Street se desploma cerca de 3% por la IA y la expectativa de más subas de tasas",
      "resumen": "El S&P 500 cayó 2,9% a 7.046, su peor día desde el 20 de noviembre, y el Dow perdió 3,1%. La inflación de noviembre fue de 3,7% anual y el mercado teme más subas de la Fed, mientras se suman dudas sobre el financiamiento de la IA.",
      "fuente": "Yahoo Finance",
@@ -75,13 +82,6 @@
      "fuente": "CNBC",
      "fecha": "2026-12-09",
      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
-    },
-    {
-     "titulo": "Wall Street rebota con la tecnología mientras espera a la Fed",
-     "resumen": "El S&P 500 subió 0,48% a 7.257 y el Nasdaq 0,84% el martes, de la mano de las tecnológicas. Hoy la Fed decide la tasa y el mercado espera una suba de 0,25 puntos.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-08",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-edge-ai-110211920.html"
     }
    ]
   },
@@ -131,7 +131,15 @@
   {
    "ticker": "AMZN",
    "nombre": "Amazon",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Venta global de tecnológicas y desplome del petróleo",
+     "resumen": "Amazon subió cerca de 1% el viernes, entre las tecnológicas que rebotaron un poco después de la fuerte venta del jueves por las dudas sobre el financiamiento de la IA.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-11",
+     "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html"
+    }
+   ]
   },
   {
    "ticker": "AAPL",
@@ -148,6 +156,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin ronda los US$48.000 y se encamina a una racha histórica de 10 semanas en baja",
+     "resumen": "Bitcoin cerró el domingo cerca de US$47.900 y está a punto de sumar una racha récord de semanas consecutivas en baja.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-13",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-13-222405645.html"
+    },
+    {
      "titulo": "Bitcoin pierde los US$48.000 por la inflación persistente en EE.UU.",
      "resumen": "Bitcoin llegó a caer 6,24% a US$47.660 el jueves, después de haber operado arriba de US$50.000 el miércoles. El dato de inflación hizo subir los rendimientos del Tesoro.",
      "fuente": "Yahoo Finance",
@@ -160,38 +175,31 @@
      "fuente": "Bloomberg",
      "fecha": "2026-12-10",
      "url": "https://www.bloomberg.com/news/articles/2026-12-10/bitcoin-s-rebound-to-50-000-falters-as-fed-signals-more-hikes"
-    },
-    {
-     "titulo": "Bitcoin se estanca en US$47.000 con la Fed en el foco",
-     "resumen": "Bitcoin quedó trabado cerca de los US$47.000 mientras el mercado mira las mejoras de encriptación y la decisión de tasas de la Fed.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-08",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebound-stalls-47k-encryption-034522719.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este viernes 11 de diciembre",
-   "resumen": "El mayorista arranca en $1.628 y el blue a $1.650/$1.670. El CCL está en $1.762,15.",
+   "titulo": "Dólar hoy: a cuánto cotiza este lunes 14 de diciembre",
+   "resumen": "El oficial en el Banco Nación está a $1.605/$1.655 y el mayorista en $1.629. El blue cotiza a $1.660/$1.680 y el CCL ronda los $1.752.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-14",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-14-diciembre-n6355490"
+  },
+  {
+   "titulo": "El BCRA no compró dólares por segunda rueda, pero las reservas subieron u$s431 millones en la semana",
+   "resumen": "El Central no intervino ni el jueves ni el viernes. Las reservas llegaron a u$s49.682 millones y las compras de diciembre suman u$s194 millones.",
    "fuente": "Ámbito",
    "fecha": "2026-12-11",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-viernes-11-diciembre-n6354713"
+   "url": "https://www.ambito.com/finanzas/el-bcra-no-compro-dolares-segunda-rueda-pero-las-reservas-subieron-us431-millones-la-semana-n6355051"
   },
   {
-   "titulo": "El mayorista suma su cuarta suba seguida y queda a un paso de los $1.630",
-   "resumen": "El dólar mayorista cerró el jueves en $1.628, su cuarta suba consecutiva.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-10",
-   "url": "https://www.ambito.com/economia/el-dolar-volvio-subir-y-alcanzo-un-nuevo-record-nominal-que-espera-el-mercado-n6354286"
-  },
-  {
-   "titulo": "Dólar hoy: a cuánto cerró este jueves 10 de diciembre",
-   "resumen": "El oficial del Banco Nación cerró a $1.605/$1.655 y el blue a $1.650/$1.670. El MEP terminó en $1.656,73 y el CCL en $1.752,50.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-10",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-10-diciembre-n6354555"
+   "titulo": "Semana financiera: el riesgo país se mantuvo arriba de 900 puntos y el dólar marcó un nuevo máximo",
+   "resumen": "El mayorista subió 0,49% en la semana y alcanzó un nuevo máximo nominal, mientras el riesgo país se consolidó por encima de los 900 puntos.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-12",
+   "url": "https://www.infobae.com/economia/2026/12/12/semana-financiera-el-riesgo-pais-se-consolido-por-encima-de-los-900-puntos-y-el-dolar-alcanzo-un-nuevo-maximo/"
   }
  ]
 }
