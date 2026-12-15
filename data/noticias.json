@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-14T08:35-03:00",
+ "actualizado": "2026-12-15T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Nvidia cae 3% a su menor nivel desde mayo de 2025",
+     "resumen": "La acción cerró el lunes cerca de US$123,62, después de haber subido a la mañana, y borró todo lo que había ganado desde que se anunció la vuelta de Jensen Huang como CEO.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-14",
+     "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    },
     {
      "titulo": "Nvidia toca su mínimo de 2026: se evaporaron casi US$2,8 billones desde octubre",
      "resumen": "La acción cayó a la zona de US$124,65 el viernes, su nivel más bajo del año, y acumula unos US$2,8 billones de valor perdido desde octubre. Su 10-Q demorado reveló investigaciones de la SEC, Justicia y Comercio.",
@@ -18,13 +25,6 @@
      "fuente": "CNBC",
      "fecha": "2026-12-10",
      "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
-    },
-    {
-     "titulo": "Nvidia presenta su 10-Q demorado: SEC, Justicia y Comercio la investigan",
-     "resumen": "En el informe presentado ayer sobre la hora, Nvidia reveló que la SEC, el Departamento de Justicia y el de Comercio investigan temas ligados a Megaspeed y otros clientes. La acción subía cerca de 1% después del cierre.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-09",
-     "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
     }
    ]
   },
@@ -63,6 +63,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "El S&P 500 cae 1,2% y queda debajo de 7.000 por las dudas sobre la IA",
+     "resumen": "El S&P 500 cerró en 6.984 y el Nasdaq perdió 1,2% el lunes. Pesaron las dudas sobre el financiamiento de la IA, la inflación persistente y las proyecciones de dos subas de tasas más el año que viene.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-14",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
+    },
+    {
      "titulo": "Wall Street cierra otra semana en baja pese al rebote del viernes",
      "resumen": "El S&P 500 subió 0,28% a 7.066 el viernes, impulsado por la tecnología y la baja del petróleo, pero en la semana el S&P y el Dow perdieron más de 3%. Es la segunda semana negativa seguida.",
      "fuente": "Yahoo Finance",
@@ -75,13 +82,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-10",
      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
-    },
-    {
-     "titulo": "La Fed sube la tasa y anticipa dos aumentos más en 2027",
-     "resumen": "La Reserva Federal subió la tasa 0,25 punto, a un rango de 4%-4,25%, por unanimidad y pese a las quejas de Trump. Proyecta dos subas más en 2027. El S&P 500 cerró casi sin cambios en 7.258, después de llegar a caer 1,4%.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-09",
-     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
     }
    ]
   },
@@ -113,15 +113,7 @@
   {
    "ticker": "GOOGL",
    "nombre": "Alphabet",
-   "noticias": [
-    {
-     "titulo": "Alphabet sube 1,6% en un día de baja y Wing amplía su acuerdo con DoorDash",
-     "resumen": "Alphabet fue una de las pocas grandes tecnológicas en alza el lunes. Su unidad de drones Wing amplía su asociación con DoorDash para entregas de comida.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-07",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
-    }
-   ]
+   "noticias": []
   },
   {
    "ticker": "MDLZ",
@@ -156,6 +148,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Las cripto caen con un clima de aversión al riesgo",
+     "resumen": "Bitcoin bajó 2,44% a US$46.422 el lunes, en un día de mal humor en los mercados.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-14",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-14-224239674.html"
+    },
+    {
      "titulo": "Bitcoin ronda los US$48.000 y se encamina a una racha histórica de 10 semanas en baja",
      "resumen": "Bitcoin cerró el domingo cerca de US$47.900 y está a punto de sumar una racha récord de semanas consecutivas en baja.",
      "fuente": "Yahoo Finance",
@@ -168,38 +167,31 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-10",
      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48-000-174630180.html"
-    },
-    {
-     "titulo": "Se frena el rebote de bitcoin a US$50.000 porque la Fed anticipa más subas",
-     "resumen": "Bitcoin cayó más de 4,5% y quedó por debajo de US$48.000 el jueves a la mañana, después de que la Fed proyectara dos aumentos de tasa más en 2027.",
-     "fuente": "Bloomberg",
-     "fecha": "2026-12-10",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-10/bitcoin-s-rebound-to-50-000-falters-as-fed-signals-more-hikes"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este lunes 14 de diciembre",
-   "resumen": "El oficial en el Banco Nación está a $1.605/$1.655 y el mayorista en $1.629. El blue cotiza a $1.660/$1.680 y el CCL ronda los $1.752.",
+   "titulo": "Dólar hoy: a cuánto cotiza este martes 15 de diciembre",
+   "resumen": "El mayorista arranca en $1.629, el MEP ronda los $1.665,94 y el CCL los $1.779,21.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-15",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-15-diciembre-n6355905"
+  },
+  {
+   "titulo": "El BCRA sumó tres ruedas sin comprar dólares, pero las reservas subieron por un desembolso del BID",
+   "resumen": "El Central volvió a no comprar divisas el lunes. Aun así, las reservas subieron u$s50 millones, a u$s49.732 millones, en parte por un ingreso del BID.",
    "fuente": "Ámbito",
    "fecha": "2026-12-14",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-14-diciembre-n6355490"
+   "url": "https://www.ambito.com/finanzas/el-bcra-sumo-su-tercera-rueda-seguida-compra-dolares-aunque-las-reservas-subieron-desembolso-del-bid-n6355800"
   },
   {
-   "titulo": "El BCRA no compró dólares por segunda rueda, pero las reservas subieron u$s431 millones en la semana",
-   "resumen": "El Central no intervino ni el jueves ni el viernes. Las reservas llegaron a u$s49.682 millones y las compras de diciembre suman u$s194 millones.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-11",
-   "url": "https://www.ambito.com/finanzas/el-bcra-no-compro-dolares-segunda-rueda-pero-las-reservas-subieron-us431-millones-la-semana-n6355051"
-  },
-  {
-   "titulo": "Semana financiera: el riesgo país se mantuvo arriba de 900 puntos y el dólar marcó un nuevo máximo",
-   "resumen": "El mayorista subió 0,49% en la semana y alcanzó un nuevo máximo nominal, mientras el riesgo país se consolidó por encima de los 900 puntos.",
-   "fuente": "Infobae",
-   "fecha": "2026-12-12",
-   "url": "https://www.infobae.com/economia/2026/12/12/semana-financiera-el-riesgo-pais-se-consolido-por-encima-de-los-900-puntos-y-el-dolar-alcanzo-un-nuevo-maximo/"
+   "titulo": "El oficial cerró sin cambios, pero el blue subió y amplió la brecha",
+   "resumen": "El oficial del Banco Nación cerró sin cambios a $1.605/$1.655, mientras el blue subió $20 y terminó en $1.700 para la venta.",
+   "fuente": "El Cronista",
+   "fecha": "2026-12-14",
+   "url": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-lunes-14-de-diciembre/"
   }
  ]
 }
