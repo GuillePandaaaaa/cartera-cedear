@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-15T08:35-03:00",
+ "actualizado": "2026-12-16T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Nvidia cae debajo de US$120, su menor cierre desde mayo de 2025",
+     "resumen": "La acción retrocedió 3,6% el martes y cerró en US$119,18. Desde el pico de octubre perdió cerca de la mitad de su valor, golpeada por la vuelta de Huang y el escrutinio del Congreso por los chips que llegaron a China.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-15",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+    },
     {
      "titulo": "Nvidia cae 3% a su menor nivel desde mayo de 2025",
      "resumen": "La acción cerró el lunes cerca de US$123,62, después de haber subido a la mañana, y borró todo lo que había ganado desde que se anunció la vuelta de Jensen Huang como CEO.",
@@ -18,13 +25,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-11",
      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-2026-low-190000488.html"
-    },
-    {
-     "titulo": "Nvidia borra todo lo que ganó con la vuelta de Huang",
-     "resumen": "La acción cayó más de 5% el jueves, tocó un mínimo anual de US$124,50 y cerró en US$125,57, por debajo de donde estaba antes de que Huang volviera como CEO. Ya está más de 40% abajo de su récord de octubre.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-10",
-     "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
     }
    ]
   },
@@ -43,13 +43,6 @@
      "fuente": "CNBC",
      "fecha": "2026-12-09",
      "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
-    },
-    {
-     "titulo": "Microsoft sube 4% y lidera el rebote del software",
-     "resumen": "Microsoft fue una de las grandes que más subió el martes y sumó unos US$135.000 millones de valor de mercado en un rally del software.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-08",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
     }
    ]
   },
@@ -63,6 +56,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "El Dow se desploma casi 800 puntos y borra lo que ganó en 2026",
+     "resumen": "El Dow cayó 1,62% el martes, el S&P 500 1,30% a 6.893 y el Nasdaq 0,87%. Una inflación mayorista más alta de lo esperado refuerza la idea de que la Fed vuelva a subir la tasa en enero.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-15",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html"
+    },
+    {
      "titulo": "El S&P 500 cae 1,2% y queda debajo de 7.000 por las dudas sobre la IA",
      "resumen": "El S&P 500 cerró en 6.984 y el Nasdaq perdió 1,2% el lunes. Pesaron las dudas sobre el financiamiento de la IA, la inflación persistente y las proyecciones de dos subas de tasas más el año que viene.",
      "fuente": "Yahoo Finance",
@@ -75,13 +75,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-11",
      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
-    },
-    {
-     "titulo": "Wall Street se desploma cerca de 3% por la IA y la expectativa de más subas de tasas",
-     "resumen": "El S&P 500 cayó 2,9% a 7.046, su peor día desde el 20 de noviembre, y el Dow perdió 3,1%. La inflación de noviembre fue de 3,7% anual y el mercado teme más subas de la Fed, mientras se suman dudas sobre el financiamiento de la IA.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-10",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
     }
    ]
   },
@@ -113,7 +106,15 @@
   {
    "ticker": "GOOGL",
    "nombre": "Alphabet",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Oracle vuela casi 10% con US$42.000 millones en contratos nuevos con Google y Meta",
+     "resumen": "Oracle fue la acción que más subió del S&P 500 el martes, después de presentar resultados y anunciar contratos por US$42.000 millones con Google, de Alphabet, y con Meta.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-15",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-221641519.html"
+    }
+   ]
   },
   {
    "ticker": "MDLZ",
@@ -148,6 +149,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin vuelve a perder los US$45.000 por la falta de apetito de riesgo",
+     "resumen": "Bitcoin cayó por debajo de US$45.000 el martes, presionado por factores macro, la fragilidad del apetito de riesgo y las dudas de seguridad.",
+     "fuente": "Bloomberg",
+     "fecha": "2026-12-15",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns"
+    },
+    {
      "titulo": "Las cripto caen con un clima de aversión al riesgo",
      "resumen": "Bitcoin bajó 2,44% a US$46.422 el lunes, en un día de mal humor en los mercados.",
      "fuente": "Yahoo Finance",
@@ -160,38 +168,31 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-13",
      "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-13-222405645.html"
-    },
-    {
-     "titulo": "Bitcoin pierde los US$48.000 por la inflación persistente en EE.UU.",
-     "resumen": "Bitcoin llegó a caer 6,24% a US$47.660 el jueves, después de haber operado arriba de US$50.000 el miércoles. El dato de inflación hizo subir los rendimientos del Tesoro.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-10",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48-000-174630180.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este martes 15 de diciembre",
-   "resumen": "El mayorista arranca en $1.629, el MEP ronda los $1.665,94 y el CCL los $1.779,21.",
+   "titulo": "Dólar hoy: a cuánto cotiza este miércoles 16 de diciembre",
+   "resumen": "El MEP está en $1.662,81, con una brecha de 2,3% respecto del oficial. El CCL ronda los $1.764-$1.774.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-16",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-16-diciembre-n6356326"
+  },
+  {
+   "titulo": "El BCRA compró u$s101 millones después de tres ruedas en pausa y las reservas superaron los u$s50.000 millones",
+   "resumen": "El Central volvió a comprar el martes y las reservas subieron u$s401 millones, a u$s50.133 millones, en parte por fondos del BID.",
    "fuente": "Ámbito",
    "fecha": "2026-12-15",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-15-diciembre-n6355905"
+   "url": "https://www.ambito.com/finanzas/el-bcra-compro-us101-millones-luego-tres-ruedas-pausa-y-las-reservas-superaron-los-us50000-millones-n6356221"
   },
   {
-   "titulo": "El BCRA sumó tres ruedas sin comprar dólares, pero las reservas subieron por un desembolso del BID",
-   "resumen": "El Central volvió a no comprar divisas el lunes. Aun así, las reservas subieron u$s50 millones, a u$s49.732 millones, en parte por un ingreso del BID.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-14",
-   "url": "https://www.ambito.com/finanzas/el-bcra-sumo-su-tercera-rueda-seguida-compra-dolares-aunque-las-reservas-subieron-desembolso-del-bid-n6355800"
-  },
-  {
-   "titulo": "El oficial cerró sin cambios, pero el blue subió y amplió la brecha",
-   "resumen": "El oficial del Banco Nación cerró sin cambios a $1.605/$1.655, mientras el blue subió $20 y terminó en $1.700 para la venta.",
-   "fuente": "El Cronista",
-   "fecha": "2026-12-14",
-   "url": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-lunes-14-de-diciembre/"
+   "titulo": "El dólar bajó por primera vez en casi dos semanas pese a la devaluación del real",
+   "resumen": "El mayorista cerró en baja el martes, su primera caída en casi dos semanas, aunque el real brasileño viene devaluándose.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-15",
+   "url": "https://www.infobae.com/economia/2026/12/15/el-dolar-bajo-por-primera-vez-en-casi-dos-semanas-pese-a-la-tendencia-devaluatoria-del-real-brasileno/"
   }
  ]
 }
