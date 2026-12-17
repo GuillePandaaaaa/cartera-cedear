@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-16T08:35-03:00",
+ "actualizado": "2026-12-17T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Nvidia sube después de que Beijing dijera que Trump está dispuesto a exportar más chips",
+     "resumen": "La acción cerró en alza el miércoles, después de que Beijing informara que Trump le dijo a Xi Jinping que EE.UU. está dispuesto a exportar más chips a China. En la misma rueda había tocado un nuevo mínimo de 52 semanas de US$118,25.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-16",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-221653070.html"
+    },
     {
      "titulo": "Nvidia cae debajo de US$120, su menor cierre desde mayo de 2025",
      "resumen": "La acción retrocedió 3,6% el martes y cerró en US$119,18. Desde el pico de octubre perdió cerca de la mitad de su valor, golpeada por la vuelta de Huang y el escrutinio del Congreso por los chips que llegaron a China.",
@@ -18,13 +25,6 @@
      "fuente": "CNBC",
      "fecha": "2026-12-14",
      "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
-    },
-    {
-     "titulo": "Nvidia toca su mínimo de 2026: se evaporaron casi US$2,8 billones desde octubre",
-     "resumen": "La acción cayó a la zona de US$124,65 el viernes, su nivel más bajo del año, y acumula unos US$2,8 billones de valor perdido desde octubre. Su 10-Q demorado reveló investigaciones de la SEC, Justicia y Comercio.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-11",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-2026-low-190000488.html"
     }
    ]
   },
@@ -36,15 +36,7 @@
   {
    "ticker": "MSFT",
    "nombre": "Microsoft",
-   "noticias": [
-    {
-     "titulo": "Microsoft cae más de 3% en una rueda en la que Micron vuela 9%",
-     "resumen": "Microsoft fue una de las acciones que más se movieron el miércoles: bajó más de 3%, después de haber subido 4% el día anterior.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-09",
-     "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
-    }
-   ]
+   "noticias": []
   },
   {
    "ticker": "PG",
@@ -55,6 +47,13 @@
    "ticker": "SPY",
    "nombre": "S&P 500 (ETF)",
    "noticias": [
+    {
+     "titulo": "Rebote de la tecnología: el Dow corta cinco bajas seguidas y el S&P 500 sigue en positivo en el año",
+     "resumen": "El S&P 500 subió cerca de 1,2% a 6.974 y el Nasdaq 1,5% el miércoles, de la mano de Micron, Nvidia y otras acciones de IA. El Dow ganó 0,4% y cortó cinco caídas consecutivas.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-16",
+     "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+    },
     {
      "titulo": "El Dow se desploma casi 800 puntos y borra lo que ganó en 2026",
      "resumen": "El Dow cayó 1,62% el martes, el S&P 500 1,30% a 6.893 y el Nasdaq 0,87%. Una inflación mayorista más alta de lo esperado refuerza la idea de que la Fed vuelva a subir la tasa en enero.",
@@ -68,13 +67,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-14",
      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
-    },
-    {
-     "titulo": "Wall Street cierra otra semana en baja pese al rebote del viernes",
-     "resumen": "El S&P 500 subió 0,28% a 7.066 el viernes, impulsado por la tecnología y la baja del petróleo, pero en la semana el S&P y el Dow perdieron más de 3%. Es la segunda semana negativa seguida.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-11",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
     }
    ]
   },
@@ -137,17 +129,40 @@
   {
    "ticker": "AAPL",
    "nombre": "Apple",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Micron vuela por un acuerdo ampliado con Apple de cerca de US$8.500 millones",
+     "resumen": "Apple comprará unos US$8.500 millones de chips de memoria de la planta de Micron en Virginia, con producción desde 2028. Las acciones de memoria y almacenamiento, entre ellas Sandisk, subieron junto con Micron.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-16",
+     "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html"
+    }
+   ]
   },
   {
    "ticker": "SNDK",
    "nombre": "Sandisk",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Micron vuela por un acuerdo ampliado con Apple de cerca de US$8.500 millones",
+     "resumen": "Apple comprará unos US$8.500 millones de chips de memoria de la planta de Micron en Virginia, con producción desde 2028. Las acciones de memoria y almacenamiento, entre ellas Sandisk, subieron junto con Micron.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-16",
+     "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html"
+    }
+   ]
   },
   {
    "ticker": "IBIT",
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
+    {
+     "titulo": "Bitcoin sigue cayendo con miedo extremo en el mercado cripto",
+     "resumen": "Bitcoin perdió más de 5% el miércoles y se acercó a los US$40.000, presionado por factores macro, salidas de los ETF y dudas sobre las empresas que tienen bitcoin en su tesorería.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-16",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-keeps-sliding-extreme-fear-161809331.html"
+    },
     {
      "titulo": "Bitcoin vuelve a perder los US$45.000 por la falta de apetito de riesgo",
      "resumen": "Bitcoin cayó por debajo de US$45.000 el martes, presionado por factores macro, la fragilidad del apetito de riesgo y las dudas de seguridad.",
@@ -161,38 +176,31 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-14",
      "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-14-224239674.html"
-    },
-    {
-     "titulo": "Bitcoin ronda los US$48.000 y se encamina a una racha histórica de 10 semanas en baja",
-     "resumen": "Bitcoin cerró el domingo cerca de US$47.900 y está a punto de sumar una racha récord de semanas consecutivas en baja.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-13",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-13-222405645.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este miércoles 16 de diciembre",
-   "resumen": "El MEP está en $1.662,81, con una brecha de 2,3% respecto del oficial. El CCL ronda los $1.764-$1.774.",
+   "titulo": "Dólar hoy: a cuánto cotiza este jueves 17 de diciembre",
+   "resumen": "El mayorista arranca en $1.618, el MEP en $1.649,81 y el CCL en $1.751,09. El riesgo país bajó a 877 puntos.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-17",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-jueves-17-diciembre-n6356787"
+  },
+  {
+   "titulo": "El BCRA hizo la mayor compra de dólares en dos meses y suma casi USD 17.000 millones en 2026",
+   "resumen": "El Central compró USD 175 millones el miércoles y las reservas subieron a USD 50.248 millones, máximo desde el 4 de noviembre. El directorio del FMI aprobó la tercera revisión del programa, que habilita un desembolso de USD 900 millones.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16",
+   "url": "https://www.infobae.com/economia/2026/12/16/el-banco-central-efectuo-la-mayor-compra-de-dolares-en-dos-meses-y-suma-casi-usd-17000-millones-en-2026/"
+  },
+  {
+   "titulo": "El mayorista bajó por segunda rueda y quedó debajo de los $1.620",
+   "resumen": "El mayorista cayó $7 el miércoles hasta $1.618, su segunda baja consecutiva.",
    "fuente": "Ámbito",
    "fecha": "2026-12-16",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-16-diciembre-n6356326"
-  },
-  {
-   "titulo": "El BCRA compró u$s101 millones después de tres ruedas en pausa y las reservas superaron los u$s50.000 millones",
-   "resumen": "El Central volvió a comprar el martes y las reservas subieron u$s401 millones, a u$s50.133 millones, en parte por fondos del BID.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-15",
-   "url": "https://www.ambito.com/finanzas/el-bcra-compro-us101-millones-luego-tres-ruedas-pausa-y-las-reservas-superaron-los-us50000-millones-n6356221"
-  },
-  {
-   "titulo": "El dólar bajó por primera vez en casi dos semanas pese a la devaluación del real",
-   "resumen": "El mayorista cerró en baja el martes, su primera caída en casi dos semanas, aunque el real brasileño viene devaluándose.",
-   "fuente": "Infobae",
-   "fecha": "2026-12-15",
-   "url": "https://www.infobae.com/economia/2026/12/15/el-dolar-bajo-por-primera-vez-en-casi-dos-semanas-pese-a-la-tendencia-devaluatoria-del-real-brasileno/"
+   "url": "https://www.ambito.com/finanzas/el-dolar-sigue-calma-y-enero-el-ajuste-las-bandas-bajara-ritmo-el-dato-inflacion-n6356346"
   }
  ]
 }
