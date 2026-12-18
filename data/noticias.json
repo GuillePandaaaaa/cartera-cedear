@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-17T08:35-03:00",
+ "actualizado": "2026-12-18T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Nvidia vuela casi 12% por la renovada demanda de chips de IA",
+     "resumen": "La acción subió casi 12% el jueves y cerró cerca de US$137,95, impulsada por versiones de que Anthropic busca unos US$17.000 millones para comprar chips de Nvidia.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-220654811.html"
+    },
     {
      "titulo": "Nvidia sube después de que Beijing dijera que Trump está dispuesto a exportar más chips",
      "resumen": "La acción cerró en alza el miércoles, después de que Beijing informara que Trump le dijo a Xi Jinping que EE.UU. está dispuesto a exportar más chips a China. En la misma rueda había tocado un nuevo mínimo de 52 semanas de US$118,25.",
@@ -18,13 +25,6 @@
      "fuente": "CNBC",
      "fecha": "2026-12-15",
      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
-    },
-    {
-     "titulo": "Nvidia cae 3% a su menor nivel desde mayo de 2025",
-     "resumen": "La acción cerró el lunes cerca de US$123,62, después de haber subido a la mañana, y borró todo lo que había ganado desde que se anunció la vuelta de Jensen Huang como CEO.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-14",
-     "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
     }
    ]
   },
@@ -36,7 +36,15 @@
   {
    "ticker": "MSFT",
    "nombre": "Microsoft",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Amazon y Microsoft firman el acuerdo de superinteligencia de la Casa Blanca",
+     "resumen": "Amazon y Microsoft se sumaron al Acuerdo de la Casa Blanca sobre Superinteligencia, un compromiso voluntario sin fuerza legal, sin penalidades ni plazos publicados.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-17",
+     "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-signing-white-house-120403162.html"
+    }
+   ]
   },
   {
    "ticker": "PG",
@@ -47,6 +55,13 @@
    "ticker": "SPY",
    "nombre": "S&P 500 (ETF)",
    "noticias": [
+    {
+     "titulo": "El Nasdaq vuela 4% y el S&P 500 sube 3,2% con Nvidia al frente",
+     "resumen": "El S&P 500 cerró en 7.196, en su segunda mayor suba diaria del año, el Nasdaq ganó 4,14% y el Dow sumó 1.057 puntos. Después del cierre, Micron cayó más de 5% porque su proyección no convenció.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    },
     {
      "titulo": "Rebote de la tecnología: el Dow corta cinco bajas seguidas y el S&P 500 sigue en positivo en el año",
      "resumen": "El S&P 500 subió cerca de 1,2% a 6.974 y el Nasdaq 1,5% el miércoles, de la mano de Micron, Nvidia y otras acciones de IA. El Dow ganó 0,4% y cortó cinco caídas consecutivas.",
@@ -60,13 +75,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-15",
      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html"
-    },
-    {
-     "titulo": "El S&P 500 cae 1,2% y queda debajo de 7.000 por las dudas sobre la IA",
-     "resumen": "El S&P 500 cerró en 6.984 y el Nasdaq perdió 1,2% el lunes. Pesaron las dudas sobre el financiamiento de la IA, la inflación persistente y las proyecciones de dos subas de tasas más el año que viene.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-14",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
     }
    ]
   },
@@ -118,6 +126,13 @@
    "nombre": "Amazon",
    "noticias": [
     {
+     "titulo": "Amazon y Microsoft firman el acuerdo de superinteligencia de la Casa Blanca",
+     "resumen": "Amazon y Microsoft se sumaron al Acuerdo de la Casa Blanca sobre Superinteligencia, un compromiso voluntario sin fuerza legal, sin penalidades ni plazos publicados.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-17",
+     "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-signing-white-house-120403162.html"
+    },
+    {
      "titulo": "Venta global de tecnológicas y desplome del petróleo",
      "resumen": "Amazon subió cerca de 1% el viernes, entre las tecnológicas que rebotaron un poco después de la fuerte venta del jueves por las dudas sobre el financiamiento de la IA.",
      "fuente": "CNBC",
@@ -157,6 +172,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin sube 4,5% y Ethereum casi 10% por una novedad de la SEC sobre DeFi",
+     "resumen": "Bitcoin subió 4,5% a la zona de US$45.960 el jueves, después de haber tocado un mínimo de dos semanas cerca de US$42.450 el miércoles.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-17-230406006.html"
+    },
+    {
      "titulo": "Bitcoin sigue cayendo con miedo extremo en el mercado cripto",
      "resumen": "Bitcoin perdió más de 5% el miércoles y se acercó a los US$40.000, presionado por factores macro, salidas de los ETF y dudas sobre las empresas que tienen bitcoin en su tesorería.",
      "fuente": "Yahoo Finance",
@@ -169,38 +191,31 @@
      "fuente": "Bloomberg",
      "fecha": "2026-12-15",
      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns"
-    },
-    {
-     "titulo": "Las cripto caen con un clima de aversión al riesgo",
-     "resumen": "Bitcoin bajó 2,44% a US$46.422 el lunes, en un día de mal humor en los mercados.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-14",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-14-224239674.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este jueves 17 de diciembre",
-   "resumen": "El mayorista arranca en $1.618, el MEP en $1.649,81 y el CCL en $1.751,09. El riesgo país bajó a 877 puntos.",
+   "titulo": "Dólar hoy: a cuánto cotiza este viernes 18 de diciembre",
+   "resumen": "El oficial en el Banco Nación arranca a $1.595/$1.645 y el mayorista en $1.619. El MEP está en $1.646,84 y el CCL en $1.767,63.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-18",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-viernes-18-diciembre-n6357243"
+  },
+  {
+   "titulo": "El BCRA compró por tercer día seguido y las reservas tocan el nivel más alto de la era Milei",
+   "resumen": "El Central compró USD 36 millones el jueves. Las reservas saltaron a USD 51.574 millones con el desembolso de USD 845 millones del FMI.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-17",
+   "url": "https://www.infobae.com/economia/2026/12/17/el-banco-central-compro-dolares-por-tercer-dia-consecutivo-y-las-reservas-alcanzaron-el-nivel-mas-alto-en-la-era-milei/"
+  },
+  {
+   "titulo": "El blue bajó por segunda rueda y volvió a quedar debajo de los $1.700",
+   "resumen": "El dólar blue cerró el jueves en $1.695 para la venta, su segunda baja consecutiva.",
    "fuente": "Ámbito",
    "fecha": "2026-12-17",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-jueves-17-diciembre-n6356787"
-  },
-  {
-   "titulo": "El BCRA hizo la mayor compra de dólares en dos meses y suma casi USD 17.000 millones en 2026",
-   "resumen": "El Central compró USD 175 millones el miércoles y las reservas subieron a USD 50.248 millones, máximo desde el 4 de noviembre. El directorio del FMI aprobó la tercera revisión del programa, que habilita un desembolso de USD 900 millones.",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16",
-   "url": "https://www.infobae.com/economia/2026/12/16/el-banco-central-efectuo-la-mayor-compra-de-dolares-en-dos-meses-y-suma-casi-usd-17000-millones-en-2026/"
-  },
-  {
-   "titulo": "El mayorista bajó por segunda rueda y quedó debajo de los $1.620",
-   "resumen": "El mayorista cayó $7 el miércoles hasta $1.618, su segunda baja consecutiva.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-16",
-   "url": "https://www.ambito.com/finanzas/el-dolar-sigue-calma-y-enero-el-ajuste-las-bandas-bajara-ritmo-el-dato-inflacion-n6356346"
+   "url": "https://www.ambito.com/finanzas/el-dolar-blue-cayo-segunda-rueda-consecutiva-y-volvio-quedar-debajo-los-1700-n6357104"
   }
  ]
 }
