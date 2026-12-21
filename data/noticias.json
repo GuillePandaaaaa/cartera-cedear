@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-18T08:35-03:00",
+ "actualizado": "2026-12-21T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Qué sigue para Nvidia después de que Lutnick declarara en el Congreso",
+     "resumen": "Nvidia subió casi 12% el jueves, su mayor suba diaria desde que se anunció la vuelta de Huang, tras la declaración del secretario de Comercio Howard Lutnick en el Senado. Lutnick dijo que el papel de Nvidia en el desvío de chips 'merece investigarse'.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-18",
+     "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
+    },
     {
      "titulo": "Nvidia vuela casi 12% por la renovada demanda de chips de IA",
      "resumen": "La acción subió casi 12% el jueves y cerró cerca de US$137,95, impulsada por versiones de que Anthropic busca unos US$17.000 millones para comprar chips de Nvidia.",
@@ -18,13 +25,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-16",
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-221653070.html"
-    },
-    {
-     "titulo": "Nvidia cae debajo de US$120, su menor cierre desde mayo de 2025",
-     "resumen": "La acción retrocedió 3,6% el martes y cerró en US$119,18. Desde el pico de octubre perdió cerca de la mitad de su valor, golpeada por la vuelta de Huang y el escrutinio del Congreso por los chips que llegaron a China.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-15",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
     }
    ]
   },
@@ -56,6 +56,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "Wall Street suma tres subas seguidas y recorta las pérdidas de diciembre",
+     "resumen": "El S&P 500 subió 1,46% a 7.301 el viernes y cerró la semana con +3,3%, mientras el Nasdaq ganó 5,5% en la semana. Esta semana es corta por Navidad y el mercado espera el dato de inflación PCE.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-18",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+    },
+    {
      "titulo": "El Nasdaq vuela 4% y el S&P 500 sube 3,2% con Nvidia al frente",
      "resumen": "El S&P 500 cerró en 7.196, en su segunda mayor suba diaria del año, el Nasdaq ganó 4,14% y el Dow sumó 1.057 puntos. Después del cierre, Micron cayó más de 5% porque su proyección no convenció.",
      "fuente": "Yahoo Finance",
@@ -68,13 +75,6 @@
      "fuente": "CNBC",
      "fecha": "2026-12-16",
      "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
-    },
-    {
-     "titulo": "El Dow se desploma casi 800 puntos y borra lo que ganó en 2026",
-     "resumen": "El Dow cayó 1,62% el martes, el S&P 500 1,30% a 6.893 y el Nasdaq 0,87%. Una inflación mayorista más alta de lo esperado refuerza la idea de que la Fed vuelva a subir la tasa en enero.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-15",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html"
     }
    ]
   },
@@ -131,13 +131,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-17",
      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-signing-white-house-120403162.html"
-    },
-    {
-     "titulo": "Venta global de tecnológicas y desplome del petróleo",
-     "resumen": "Amazon subió cerca de 1% el viernes, entre las tecnológicas que rebotaron un poco después de la fuerte venta del jueves por las dudas sobre el financiamiento de la IA.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-11",
-     "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html"
     }
    ]
   },
@@ -145,6 +138,13 @@
    "ticker": "AAPL",
    "nombre": "Apple",
    "noticias": [
+    {
+     "titulo": "Apple sube 2,75% por el acuerdo de chips de memoria con Micron",
+     "resumen": "Apple cerró el viernes en US$337,76, con una suba de 2,75%. Por el acuerdo de US$8.500 millones, la memoria de Micron va a ir en los módems 5G propios de Apple.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-18",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html"
+    },
     {
      "titulo": "Micron vuela por un acuerdo ampliado con Apple de cerca de US$8.500 millones",
      "resumen": "Apple comprará unos US$8.500 millones de chips de memoria de la planta de Micron en Virginia, con producción desde 2028. Las acciones de memoria y almacenamiento, entre ellas Sandisk, subieron junto con Micron.",
@@ -159,6 +159,13 @@
    "nombre": "Sandisk",
    "noticias": [
     {
+     "titulo": "Sandisk se hunde hasta 9% por la débil proyección de Micron",
+     "resumen": "Sandisk llegó a caer 9% el viernes, en sintonía con Micron, después de que su proyección y sus comentarios sobre la memoria NAND decepcionaran.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-18",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+    },
+    {
      "titulo": "Micron vuela por un acuerdo ampliado con Apple de cerca de US$8.500 millones",
      "resumen": "Apple comprará unos US$8.500 millones de chips de memoria de la planta de Micron en Virginia, con producción desde 2028. Las acciones de memoria y almacenamiento, entre ellas Sandisk, subieron junto con Micron.",
      "fuente": "Yahoo Finance",
@@ -172,6 +179,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin pierde los US$46.000 por salidas de los ETF y temores de seguridad",
+     "resumen": "Bitcoin cayó 2,1% a US$45.535 y acumula una baja de 48% en 2026, presionado por las salidas persistentes de los ETF y las dudas sobre seguridad.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-21",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-46-000-044044620.html"
+    },
+    {
      "titulo": "Bitcoin sube 4,5% y Ethereum casi 10% por una novedad de la SEC sobre DeFi",
      "resumen": "Bitcoin subió 4,5% a la zona de US$45.960 el jueves, después de haber tocado un mínimo de dos semanas cerca de US$42.450 el miércoles.",
      "fuente": "Yahoo Finance",
@@ -184,38 +198,31 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-16",
      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-keeps-sliding-extreme-fear-161809331.html"
-    },
-    {
-     "titulo": "Bitcoin vuelve a perder los US$45.000 por la falta de apetito de riesgo",
-     "resumen": "Bitcoin cayó por debajo de US$45.000 el martes, presionado por factores macro, la fragilidad del apetito de riesgo y las dudas de seguridad.",
-     "fuente": "Bloomberg",
-     "fecha": "2026-12-15",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este viernes 18 de diciembre",
-   "resumen": "El oficial en el Banco Nación arranca a $1.595/$1.645 y el mayorista en $1.619. El MEP está en $1.646,84 y el CCL en $1.767,63.",
+   "titulo": "Dólar hoy: a cuánto cotiza este lunes 21 de diciembre",
+   "resumen": "El mayorista arranca en $1.625 y el blue a $1.670/$1.690. El MEP está en $1.662,91 y el CCL en $1.756,96.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-21",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-21-diciembre-n6357997"
+  },
+  {
+   "titulo": "El BCRA superó su meta máxima de compras con más de USD 17.000 millones en 2026",
+   "resumen": "El Central compró USD 36 millones el viernes y acumula USD 17.023 millones en el año. Las reservas brutas llegaron a USD 51.822 millones, el máximo desde septiembre de 2019.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18",
+   "url": "https://www.infobae.com/economia/2026/12/18/el-banco-central-supero-su-meta-maxima-de-compra-de-dolares-tras-sumar-mas-de-usd-17000-millones-en-2026/"
+  },
+  {
+   "titulo": "Dólar hoy: a cuánto cerró este viernes 18 de diciembre",
+   "resumen": "El mayorista cerró en $1.625, con una baja semanal de 0,3%, la primera en más de un mes. El oficial del Banco Nación terminó en $1.650 y el blue en $1.690.",
    "fuente": "Ámbito",
    "fecha": "2026-12-18",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-viernes-18-diciembre-n6357243"
-  },
-  {
-   "titulo": "El BCRA compró por tercer día seguido y las reservas tocan el nivel más alto de la era Milei",
-   "resumen": "El Central compró USD 36 millones el jueves. Las reservas saltaron a USD 51.574 millones con el desembolso de USD 845 millones del FMI.",
-   "fuente": "Infobae",
-   "fecha": "2026-12-17",
-   "url": "https://www.infobae.com/economia/2026/12/17/el-banco-central-compro-dolares-por-tercer-dia-consecutivo-y-las-reservas-alcanzaron-el-nivel-mas-alto-en-la-era-milei/"
-  },
-  {
-   "titulo": "El blue bajó por segunda rueda y volvió a quedar debajo de los $1.700",
-   "resumen": "El dólar blue cerró el jueves en $1.695 para la venta, su segunda baja consecutiva.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-17",
-   "url": "https://www.ambito.com/finanzas/el-dolar-blue-cayo-segunda-rueda-consecutiva-y-volvio-quedar-debajo-los-1700-n6357104"
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-viernes-18-diciembre-n6357523"
   }
  ]
 }
