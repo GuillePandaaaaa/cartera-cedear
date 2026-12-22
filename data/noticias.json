@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-21T08:35-03:00",
+ "actualizado": "2026-12-22T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Dan Niles: Nvidia enfrenta 'muchos vientos en contra' de cara a 2027",
+     "resumen": "El inversor tecnológico Dan Niles dijo que no elegiría a Nvidia como la mejor acción de semiconductores para 2027, aunque reconoció que tras la caída quedó barata en valuación.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-21",
+     "url": "https://finance.yahoo.com/technology/article/nvidia-stock-faces-a-lot-of-headwinds-heading-into-2027-tech-investor-dan-niles-says-165508348.html"
+    },
     {
      "titulo": "Qué sigue para Nvidia después de que Lutnick declarara en el Congreso",
      "resumen": "Nvidia subió casi 12% el jueves, su mayor suba diaria desde que se anunció la vuelta de Huang, tras la declaración del secretario de Comercio Howard Lutnick en el Senado. Lutnick dijo que el papel de Nvidia en el desvío de chips 'merece investigarse'.",
@@ -18,13 +25,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-17",
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-220654811.html"
-    },
-    {
-     "titulo": "Nvidia sube después de que Beijing dijera que Trump está dispuesto a exportar más chips",
-     "resumen": "La acción cerró en alza el miércoles, después de que Beijing informara que Trump le dijo a Xi Jinping que EE.UU. está dispuesto a exportar más chips a China. En la misma rueda había tocado un nuevo mínimo de 52 semanas de US$118,25.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-16",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-221653070.html"
     }
    ]
   },
@@ -56,6 +56,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "El S&P 500 sube por cuarta rueda seguida con la tecnología",
+     "resumen": "El S&P 500 ganó 0,7% a 7.349 el lunes, su mejor racha de cuatro días desde abril de 2025. El Nasdaq subió 0,5% y el Dow también 0,5%. Apple y Microsoft subieron cerca de 1%.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-21",
+     "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+    },
+    {
      "titulo": "Wall Street suma tres subas seguidas y recorta las pérdidas de diciembre",
      "resumen": "El S&P 500 subió 1,46% a 7.301 el viernes y cerró la semana con +3,3%, mientras el Nasdaq ganó 5,5% en la semana. Esta semana es corta por Navidad y el mercado espera el dato de inflación PCE.",
      "fuente": "Yahoo Finance",
@@ -68,13 +75,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-17",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-    },
-    {
-     "titulo": "Rebote de la tecnología: el Dow corta cinco bajas seguidas y el S&P 500 sigue en positivo en el año",
-     "resumen": "El S&P 500 subió cerca de 1,2% a 6.974 y el Nasdaq 1,5% el miércoles, de la mano de Micron, Nvidia y otras acciones de IA. El Dow ganó 0,4% y cortó cinco caídas consecutivas.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-16",
-     "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
     }
    ]
   },
@@ -108,6 +108,13 @@
    "nombre": "Alphabet",
    "noticias": [
     {
+     "titulo": "Alphabet sube 2,7% por los elogios a su modelo Gemini Helium",
+     "resumen": "Alphabet cerró el lunes en US$290,16 (+2,72%), después de que su modelo Gemini Helium fuera evaluado como comparable a los mejores del mercado a un tercio del costo por tarea.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-21",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-222015166.html"
+    },
+    {
      "titulo": "Oracle vuela casi 10% con US$42.000 millones en contratos nuevos con Google y Meta",
      "resumen": "Oracle fue la acción que más subió del S&P 500 el martes, después de presentar resultados y anunciar contratos por US$42.000 millones con Google, de Alphabet, y con Meta.",
      "fuente": "Yahoo Finance",
@@ -125,6 +132,13 @@
    "ticker": "AMZN",
    "nombre": "Amazon",
    "noticias": [
+    {
+     "titulo": "Amazon deja entrar a un agente de IA externo en sus compras",
+     "resumen": "Amazon se asoció con Instinct para que un asistente de IA externo muestre recomendaciones de productos de Alexa for Shopping. La acción subió más de 1% el lunes.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-21",
+     "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html"
+    },
     {
      "titulo": "Amazon y Microsoft firman el acuerdo de superinteligencia de la Casa Blanca",
      "resumen": "Amazon y Microsoft se sumaron al Acuerdo de la Casa Blanca sobre Superinteligencia, un compromiso voluntario sin fuerza legal, sin penalidades ni plazos publicados.",
@@ -179,6 +193,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin se debilita y queda afuera del rebote de las acciones de IA",
+     "resumen": "Bitcoin llegó a caer 3,8% a la zona de US$44.630 el lunes, sin acompañar la recuperación de las acciones ligadas a la IA.",
+     "fuente": "Bloomberg",
+     "fecha": "2026-12-21",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets"
+    },
+    {
      "titulo": "Bitcoin pierde los US$46.000 por salidas de los ETF y temores de seguridad",
      "resumen": "Bitcoin cayó 2,1% a US$45.535 y acumula una baja de 48% en 2026, presionado por las salidas persistentes de los ETF y las dudas sobre seguridad.",
      "fuente": "Yahoo Finance",
@@ -191,38 +212,31 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-17",
      "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-17-230406006.html"
-    },
-    {
-     "titulo": "Bitcoin sigue cayendo con miedo extremo en el mercado cripto",
-     "resumen": "Bitcoin perdió más de 5% el miércoles y se acercó a los US$40.000, presionado por factores macro, salidas de los ETF y dudas sobre las empresas que tienen bitcoin en su tesorería.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-16",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-keeps-sliding-extreme-fear-161809331.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este lunes 21 de diciembre",
-   "resumen": "El mayorista arranca en $1.625 y el blue a $1.670/$1.690. El MEP está en $1.662,91 y el CCL en $1.756,96.",
+   "titulo": "Dólar hoy: a cuánto cotiza este martes 22 de diciembre",
+   "resumen": "El oficial en el Banco Nación arranca a $1.605/$1.655 y el mayorista en $1.628. El blue cotiza a $1.695/$1.705, el MEP a $1.670,95 y el CCL a $1.761,25.",
    "fuente": "Ámbito",
-   "fecha": "2026-12-21",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-21-diciembre-n6357997"
+   "fecha": "2026-12-22",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-22-diciembre-n6358419"
   },
   {
-   "titulo": "El BCRA superó su meta máxima de compras con más de USD 17.000 millones en 2026",
-   "resumen": "El Central compró USD 36 millones el viernes y acumula USD 17.023 millones en el año. Las reservas brutas llegaron a USD 51.822 millones, el máximo desde septiembre de 2019.",
+   "titulo": "El BCRA volvió a comprar y las reservas superaron los USD 52.000 millones por primera vez desde 2019",
+   "resumen": "El Central compró USD 71 millones el lunes y suma USD 613 millones en diciembre. Las reservas brutas subieron USD 306 millones, a USD 52.128 millones.",
    "fuente": "Infobae",
-   "fecha": "2026-12-18",
-   "url": "https://www.infobae.com/economia/2026/12/18/el-banco-central-supero-su-meta-maxima-de-compra-de-dolares-tras-sumar-mas-de-usd-17000-millones-en-2026/"
+   "fecha": "2026-12-21",
+   "url": "https://www.infobae.com/economia/2026/12/21/el-banco-central-volvio-a-comprar-dolares-y-las-reservas-superaron-los-usd-52000-millones-por-primera-vez-desde-2019/"
   },
   {
-   "titulo": "Dólar hoy: a cuánto cerró este viernes 18 de diciembre",
-   "resumen": "El mayorista cerró en $1.625, con una baja semanal de 0,3%, la primera en más de un mes. El oficial del Banco Nación terminó en $1.650 y el blue en $1.690.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-18",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-viernes-18-diciembre-n6357523"
+   "titulo": "El riesgo país perforó los 800 puntos y las acciones argentinas volvieron a subir",
+   "resumen": "El riesgo país bajó de los 800 puntos el lunes, mientras las acciones argentinas sumaron otra jornada en alza.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21",
+   "url": "https://www.infobae.com/economia/2026/12/21/el-riesgo-pais-perforo-el-piso-de-los-800-puntos-y-las-acciones-argentinas-volvieron-a-subir/"
   }
  ]
 }
