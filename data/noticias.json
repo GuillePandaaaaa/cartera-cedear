@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-22T08:35-03:00",
+ "actualizado": "2026-12-23T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Nvidia cae 4% después de que S&P le bajara la calificación crediticia",
+     "resumen": "S&P Global Ratings bajó la nota de largo plazo de Nvidia y mencionó como riesgos las posibles violaciones a los controles de exportación y las investigaciones abiertas. El mismo día el Congreso aprobó una nueva ley de exportación de chips.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-22",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+    },
     {
      "titulo": "Dan Niles: Nvidia enfrenta 'muchos vientos en contra' de cara a 2027",
      "resumen": "El inversor tecnológico Dan Niles dijo que no elegiría a Nvidia como la mejor acción de semiconductores para 2027, aunque reconoció que tras la caída quedó barata en valuación.",
@@ -18,13 +25,6 @@
      "fuente": "CNBC",
      "fecha": "2026-12-18",
      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
-    },
-    {
-     "titulo": "Nvidia vuela casi 12% por la renovada demanda de chips de IA",
-     "resumen": "La acción subió casi 12% el jueves y cerró cerca de US$137,95, impulsada por versiones de que Anthropic busca unos US$17.000 millones para comprar chips de Nvidia.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-220654811.html"
     }
    ]
   },
@@ -56,6 +56,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "El S&P 500 y el Nasdaq cierran en baja por los controles a los chips y la rebaja de Nvidia",
+     "resumen": "El S&P 500 cayó 0,4% a 7.318 y el Nasdaq 1,1% el martes, cortando una racha de cuatro subas. La Cámara de Representantes aprobó una ley de controles a la exportación de chips y S&P bajó la nota de Nvidia.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-22",
+     "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
+    },
+    {
      "titulo": "El S&P 500 sube por cuarta rueda seguida con la tecnología",
      "resumen": "El S&P 500 ganó 0,7% a 7.349 el lunes, su mejor racha de cuatro días desde abril de 2025. El Nasdaq subió 0,5% y el Dow también 0,5%. Apple y Microsoft subieron cerca de 1%.",
      "fuente": "CNBC",
@@ -68,13 +75,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-18",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
-    },
-    {
-     "titulo": "El Nasdaq vuela 4% y el S&P 500 sube 3,2% con Nvidia al frente",
-     "resumen": "El S&P 500 cerró en 7.196, en su segunda mayor suba diaria del año, el Nasdaq ganó 4,14% y el Dow sumó 1.057 puntos. Después del cierre, Micron cayó más de 5% porque su proyección no convenció.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     }
    ]
   },
@@ -113,13 +113,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-21",
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-222015166.html"
-    },
-    {
-     "titulo": "Oracle vuela casi 10% con US$42.000 millones en contratos nuevos con Google y Meta",
-     "resumen": "Oracle fue la acción que más subió del S&P 500 el martes, después de presentar resultados y anunciar contratos por US$42.000 millones con Google, de Alphabet, y con Meta.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-15",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-221641519.html"
     }
    ]
   },
@@ -152,6 +145,13 @@
    "ticker": "AAPL",
    "nombre": "Apple",
    "noticias": [
+    {
+     "titulo": "La ventaja de Apple sobre Alphabet llega a un récord de US$1,7 billones",
+     "resumen": "Apple sigue siendo la empresa más valiosa de EE.UU. y su distancia con Alphabet, la número dos, alcanzó un récord de US$1,7 billones, mientras los gigantes de la IA tropiezan.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-22",
+     "url": "https://finance.yahoo.com/markets/article/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-as-ai-giants-stumble-151358995.html"
+    },
     {
      "titulo": "Apple sube 2,75% por el acuerdo de chips de memoria con Micron",
      "resumen": "Apple cerró el viernes en US$337,76, con una suba de 2,75%. Por el acuerdo de US$8.500 millones, la memoria de Micron va a ir en los módems 5G propios de Apple.",
@@ -193,6 +193,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin vuela después de una investigación de Anthropic sobre la amenaza cuántica",
+     "resumen": "Bitcoin subió más de 7% el martes, su mayor suba diaria desde febrero, y el miércoles superó los US$49.000 por primera vez desde el 10 de diciembre, después de que Anthropic publicara una investigación sobre amenazas cuánticas a las billeteras digitales.",
+     "fuente": "Bloomberg",
+     "fecha": "2026-12-22",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github"
+    },
+    {
      "titulo": "Bitcoin se debilita y queda afuera del rebote de las acciones de IA",
      "resumen": "Bitcoin llegó a caer 3,8% a la zona de US$44.630 el lunes, sin acompañar la recuperación de las acciones ligadas a la IA.",
      "fuente": "Bloomberg",
@@ -205,38 +212,31 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-21",
      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-46-000-044044620.html"
-    },
-    {
-     "titulo": "Bitcoin sube 4,5% y Ethereum casi 10% por una novedad de la SEC sobre DeFi",
-     "resumen": "Bitcoin subió 4,5% a la zona de US$45.960 el jueves, después de haber tocado un mínimo de dos semanas cerca de US$42.450 el miércoles.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-17-230406006.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este martes 22 de diciembre",
-   "resumen": "El oficial en el Banco Nación arranca a $1.605/$1.655 y el mayorista en $1.628. El blue cotiza a $1.695/$1.705, el MEP a $1.670,95 y el CCL a $1.761,25.",
+   "titulo": "Dólar hoy: a cuánto cotiza este miércoles 23 de diciembre",
+   "resumen": "El oficial en el Banco Nación está a $1.605/$1.655 y el mayorista en $1.628. El blue cotiza a $1.685/$1.705, el MEP a $1.664,22 y el CCL a $1.757,68.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-23",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-23-diciembre-n6358916"
+  },
+  {
+   "titulo": "El BCRA desaceleró sus compras y las reservas bajaron por primera vez en 12 ruedas",
+   "resumen": "El Central compró solo u$s17 millones el martes, contra u$s71 millones el día anterior. Las reservas cayeron USD 23 millones, a USD 52.105 millones, y cortaron una racha de once subas.",
    "fuente": "Ámbito",
    "fecha": "2026-12-22",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-22-diciembre-n6358419"
+   "url": "https://www.ambito.com/finanzas/el-bcra-desacelero-la-compra-dolares-y-las-reservas-bajaron-primera-vez-12-jornadas-n6358783"
   },
   {
-   "titulo": "El BCRA volvió a comprar y las reservas superaron los USD 52.000 millones por primera vez desde 2019",
-   "resumen": "El Central compró USD 71 millones el lunes y suma USD 613 millones en diciembre. Las reservas brutas subieron USD 306 millones, a USD 52.128 millones.",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21",
-   "url": "https://www.infobae.com/economia/2026/12/21/el-banco-central-volvio-a-comprar-dolares-y-las-reservas-superaron-los-usd-52000-millones-por-primera-vez-desde-2019/"
-  },
-  {
-   "titulo": "El riesgo país perforó los 800 puntos y las acciones argentinas volvieron a subir",
-   "resumen": "El riesgo país bajó de los 800 puntos el lunes, mientras las acciones argentinas sumaron otra jornada en alza.",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21",
-   "url": "https://www.infobae.com/economia/2026/12/21/el-riesgo-pais-perforo-el-piso-de-los-800-puntos-y-las-acciones-argentinas-volvieron-a-subir/"
+   "titulo": "El oficial cortó una racha de tres subas en un día flojo para las monedas de la región",
+   "resumen": "El mayorista cerró sin cambios en $1.628 el martes, después de tres subas seguidas, en una rueda débil para las monedas regionales.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-22",
+   "url": "https://www.ambito.com/finanzas/el-dolar-oficial-vuelve-la-mira-la-city-luego-tres-subas-consecutivas-y-la-antesala-los-pagos-deuda-n6358438"
   }
  ]
 }
