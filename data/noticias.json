@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-23T08:35-03:00",
+ "actualizado": "2026-12-24T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Nvidia sube 4,4% por versiones de un pedido de chips de SpaceX por US$250.000 millones",
+     "resumen": "La acción cerró el miércoles en US$140,81 y recuperó casi toda la baja del martes. Pesaron versiones de un pedido de chips de IA de SpaceX y las señales de Trump de que no quiere firmar la nueva ley de exportaciones.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-23",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"
+    },
     {
      "titulo": "Nvidia cae 4% después de que S&P le bajara la calificación crediticia",
      "resumen": "S&P Global Ratings bajó la nota de largo plazo de Nvidia y mencionó como riesgos las posibles violaciones a los controles de exportación y las investigaciones abiertas. El mismo día el Congreso aprobó una nueva ley de exportación de chips.",
@@ -18,13 +25,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-21",
      "url": "https://finance.yahoo.com/technology/article/nvidia-stock-faces-a-lot-of-headwinds-heading-into-2027-tech-investor-dan-niles-says-165508348.html"
-    },
-    {
-     "titulo": "Qué sigue para Nvidia después de que Lutnick declarara en el Congreso",
-     "resumen": "Nvidia subió casi 12% el jueves, su mayor suba diaria desde que se anunció la vuelta de Huang, tras la declaración del secretario de Comercio Howard Lutnick en el Senado. Lutnick dijo que el papel de Nvidia en el desvío de chips 'merece investigarse'.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-18",
-     "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
     }
    ]
   },
@@ -56,6 +56,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "El Dow vuelve a superar los 50.000 puntos mientras Nvidia rebota y se extiende la tregua con China",
+     "resumen": "El S&P 500 subió 0,82% a 7.378 y el Nasdaq 1,14% el miércoles, pese a una inflación PCE más alta de lo esperado. El Dow cerró arriba de 50.000 por primera vez desde el 9 de diciembre.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-23",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+    },
+    {
      "titulo": "El S&P 500 y el Nasdaq cierran en baja por los controles a los chips y la rebaja de Nvidia",
      "resumen": "El S&P 500 cayó 0,4% a 7.318 y el Nasdaq 1,1% el martes, cortando una racha de cuatro subas. La Cámara de Representantes aprobó una ley de controles a la exportación de chips y S&P bajó la nota de Nvidia.",
      "fuente": "Yahoo Finance",
@@ -68,20 +75,21 @@
      "fuente": "CNBC",
      "fecha": "2026-12-21",
      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
-    },
-    {
-     "titulo": "Wall Street suma tres subas seguidas y recorta las pérdidas de diciembre",
-     "resumen": "El S&P 500 subió 1,46% a 7.301 el viernes y cerró la semana con +3,3%, mientras el Nasdaq ganó 5,5% en la semana. Esta semana es corta por Navidad y el mercado espera el dato de inflación PCE.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-18",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
     }
    ]
   },
   {
    "ticker": "MELI",
    "nombre": "MercadoLibre",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Los riesgos de la cartera de préstamos podrían cambiar el caso de inversión en MercadoLibre",
+     "resumen": "Las principales preocupaciones de corto plazo son la calidad del crédito en Brasil y la presión impositiva, que junto con la competencia de Amazon podrían achicar los márgenes.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-23",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/loan-book-risks-might-change-171151667.html"
+    }
+   ]
   },
   {
    "ticker": "O",
@@ -158,13 +166,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-18",
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html"
-    },
-    {
-     "titulo": "Micron vuela por un acuerdo ampliado con Apple de cerca de US$8.500 millones",
-     "resumen": "Apple comprará unos US$8.500 millones de chips de memoria de la planta de Micron en Virginia, con producción desde 2028. Las acciones de memoria y almacenamiento, entre ellas Sandisk, subieron junto con Micron.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-16",
-     "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html"
     }
    ]
   },
@@ -178,13 +179,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-18",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
-    },
-    {
-     "titulo": "Micron vuela por un acuerdo ampliado con Apple de cerca de US$8.500 millones",
-     "resumen": "Apple comprará unos US$8.500 millones de chips de memoria de la planta de Micron en Virginia, con producción desde 2028. Las acciones de memoria y almacenamiento, entre ellas Sandisk, subieron junto con Micron.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-16",
-     "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html"
     }
    ]
   },
@@ -192,6 +186,13 @@
    "ticker": "IBIT",
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
+    {
+     "titulo": "El último dato de inflación de 2026 no es una buena señal para bitcoin y las acciones",
+     "resumen": "Bitcoin perdió los US$47.000 el miércoles, después de un dato de inflación más alto de lo esperado en EE.UU., y devolvió parte del salto del martes.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-23",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/final-us-inflation-report-2026-154623700.html"
+    },
     {
      "titulo": "Bitcoin vuela después de una investigación de Anthropic sobre la amenaza cuántica",
      "resumen": "Bitcoin subió más de 7% el martes, su mayor suba diaria desde febrero, y el miércoles superó los US$49.000 por primera vez desde el 10 de diciembre, después de que Anthropic publicara una investigación sobre amenazas cuánticas a las billeteras digitales.",
@@ -205,38 +206,31 @@
      "fuente": "Bloomberg",
      "fecha": "2026-12-21",
      "url": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets"
-    },
-    {
-     "titulo": "Bitcoin pierde los US$46.000 por salidas de los ETF y temores de seguridad",
-     "resumen": "Bitcoin cayó 2,1% a US$45.535 y acumula una baja de 48% en 2026, presionado por las salidas persistentes de los ETF y las dudas sobre seguridad.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-21",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-46-000-044044620.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este miércoles 23 de diciembre",
-   "resumen": "El oficial en el Banco Nación está a $1.605/$1.655 y el mayorista en $1.628. El blue cotiza a $1.685/$1.705, el MEP a $1.664,22 y el CCL a $1.757,68.",
+   "titulo": "Dólar hoy: a cuánto cotiza este jueves 24 de diciembre",
+   "resumen": "El oficial en el Banco Nación está a $1.605/$1.655 y el mayorista en $1.629. El blue cotiza a $1.685/$1.705, el MEP a $1.660,40 y el CCL a $1.762,15.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-24",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-jueves-24-diciembre-n6359369"
+  },
+  {
+   "titulo": "El BCRA cierra 2026 con compras récord, pero hay una gran incógnita para el año electoral",
+   "resumen": "En 2026 las compras de dólares del Central superaron la meta más optimista que se había fijado, aunque todavía no definió un objetivo de compras para 2027.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-24",
+   "url": "https://www.infobae.com/economia/2026/12/24/el-banco-central-cierra-2026-con-compra-record-de-dolares-pero-una-gran-incognita-se-cierne-sobre-el-ano-electoral/"
+  },
+  {
+   "titulo": "El mayorista subió, pero quedó debajo de los $1.630 en la previa de Nochebuena",
+   "resumen": "El dólar mayorista cerró el miércoles en $1.629, con una suba de un peso, mientras la atención estuvo en la sanción del Presupuesto 2027 y los anuncios de Milei.",
    "fuente": "Ámbito",
    "fecha": "2026-12-23",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-23-diciembre-n6358916"
-  },
-  {
-   "titulo": "El BCRA desaceleró sus compras y las reservas bajaron por primera vez en 12 ruedas",
-   "resumen": "El Central compró solo u$s17 millones el martes, contra u$s71 millones el día anterior. Las reservas cayeron USD 23 millones, a USD 52.105 millones, y cortaron una racha de once subas.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-22",
-   "url": "https://www.ambito.com/finanzas/el-bcra-desacelero-la-compra-dolares-y-las-reservas-bajaron-primera-vez-12-jornadas-n6358783"
-  },
-  {
-   "titulo": "El oficial cortó una racha de tres subas en un día flojo para las monedas de la región",
-   "resumen": "El mayorista cerró sin cambios en $1.628 el martes, después de tres subas seguidas, en una rueda débil para las monedas regionales.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-22",
-   "url": "https://www.ambito.com/finanzas/el-dolar-oficial-vuelve-la-mira-la-city-luego-tres-subas-consecutivas-y-la-antesala-los-pagos-deuda-n6358438"
+   "url": "https://www.ambito.com/finanzas/el-dolar-enfrenta-su-ultima-rueda-antes-navidad-el-discurso-javier-milei-y-la-aprobacion-del-presupuesto-2027-n6358934"
   }
  ]
 }
