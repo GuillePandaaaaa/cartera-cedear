@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T08:35-03:00",
+ "actualizado": "2026-12-25T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
@@ -36,15 +36,7 @@
   {
    "ticker": "MSFT",
    "nombre": "Microsoft",
-   "noticias": [
-    {
-     "titulo": "Amazon y Microsoft firman el acuerdo de superinteligencia de la Casa Blanca",
-     "resumen": "Amazon y Microsoft se sumaron al Acuerdo de la Casa Blanca sobre Superinteligencia, un compromiso voluntario sin fuerza legal, sin penalidades ni plazos publicados.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-17",
-     "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-signing-white-house-120403162.html"
-    }
-   ]
+   "noticias": []
   },
   {
    "ticker": "PG",
@@ -55,6 +47,13 @@
    "ticker": "SPY",
    "nombre": "S&P 500 (ETF)",
    "noticias": [
+    {
+     "titulo": "Wall Street cierra en alza la rueda corta de Nochebuena y alimenta el rally de Santa Claus",
+     "resumen": "El S&P 500 subió 0,71% a 7.431 el jueves y el Dow 0,86%, después de que EE.UU. y China extendieran seis meses su tregua comercial. Hoy el mercado está cerrado por Navidad.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-24",
+     "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
     {
      "titulo": "El Dow vuelve a superar los 50.000 puntos mientras Nvidia rebota y se extiende la tregua con China",
      "resumen": "El S&P 500 subió 0,82% a 7.378 y el Nasdaq 1,14% el miércoles, pese a una inflación PCE más alta de lo esperado. El Dow cerró arriba de 50.000 por primera vez desde el 9 de diciembre.",
@@ -68,13 +67,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-22",
      "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
-    },
-    {
-     "titulo": "El S&P 500 sube por cuarta rueda seguida con la tecnología",
-     "resumen": "El S&P 500 ganó 0,7% a 7.349 el lunes, su mejor racha de cuatro días desde abril de 2025. El Nasdaq subió 0,5% y el Dow también 0,5%. Apple y Microsoft subieron cerca de 1%.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-21",
-     "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
     }
    ]
   },
@@ -139,13 +131,6 @@
      "fuente": "CNBC",
      "fecha": "2026-12-21",
      "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html"
-    },
-    {
-     "titulo": "Amazon y Microsoft firman el acuerdo de superinteligencia de la Casa Blanca",
-     "resumen": "Amazon y Microsoft se sumaron al Acuerdo de la Casa Blanca sobre Superinteligencia, un compromiso voluntario sin fuerza legal, sin penalidades ni plazos publicados.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-17",
-     "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-signing-white-house-120403162.html"
     }
    ]
   },
@@ -187,6 +172,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin se acerca a US$50.000 y extiende el rebote navideño",
+     "resumen": "Bitcoin siguió en alza en la previa de Navidad y se acercó a los US$50.000, con un vencimiento de opciones de unos US$9.000 millones en el horizonte.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-24",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-50k-crypto-extends-080318114.html"
+    },
+    {
      "titulo": "El último dato de inflación de 2026 no es una buena señal para bitcoin y las acciones",
      "resumen": "Bitcoin perdió los US$47.000 el miércoles, después de un dato de inflación más alto de lo esperado en EE.UU., y devolvió parte del salto del martes.",
      "fuente": "Yahoo Finance",
@@ -199,38 +191,31 @@
      "fuente": "Bloomberg",
      "fecha": "2026-12-22",
      "url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github"
-    },
-    {
-     "titulo": "Bitcoin se debilita y queda afuera del rebote de las acciones de IA",
-     "resumen": "Bitcoin llegó a caer 3,8% a la zona de US$44.630 el lunes, sin acompañar la recuperación de las acciones ligadas a la IA.",
-     "fuente": "Bloomberg",
-     "fecha": "2026-12-21",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este jueves 24 de diciembre",
-   "resumen": "El oficial en el Banco Nación está a $1.605/$1.655 y el mayorista en $1.629. El blue cotiza a $1.685/$1.705, el MEP a $1.660,40 y el CCL a $1.762,15.",
+   "titulo": "Pese a que el BCRA no compró, el oficial llegó a $1.630 y las reservas rozaron los u$s53.000 millones",
+   "resumen": "En la rueda corta de Nochebuena el mayorista subió $1 a $1.630 y el Central no compró dólares. Las reservas brutas llegaron a u$s52.978 millones, máximo desde 2019.",
    "fuente": "Ámbito",
    "fecha": "2026-12-24",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-jueves-24-diciembre-n6359369"
+   "url": "https://www.ambito.com/finanzas/dolar-pese-nulas-compras-del-bcra-el-oficial-alcanzo-los-1630-y-las-reservas-rozaron-los-us53000-millones-n6359585"
   },
   {
-   "titulo": "El BCRA cierra 2026 con compras récord, pero hay una gran incógnita para el año electoral",
-   "resumen": "En 2026 las compras de dólares del Central superaron la meta más optimista que se había fijado, aunque todavía no definió un objetivo de compras para 2027.",
+   "titulo": "La Bolsa porteña subió en una rueda reducida y las reservas rozaron los USD 53.000 millones",
+   "resumen": "Las acciones argentinas subieron en la rueda corta del jueves y las reservas tocaron su nivel más alto desde 2019 por desembolsos de organismos multilaterales.",
    "fuente": "Infobae",
    "fecha": "2026-12-24",
-   "url": "https://www.infobae.com/economia/2026/12/24/el-banco-central-cierra-2026-con-compra-record-de-dolares-pero-una-gran-incognita-se-cierne-sobre-el-ano-electoral/"
+   "url": "https://www.infobae.com/economia/2026/12/24/la-bolsa-portena-subio-en-una-rueda-reducida-y-las-reservas-rozaron-los-usd-53000-millones-por-primera-vez-desde-2019/"
   },
   {
-   "titulo": "El mayorista subió, pero quedó debajo de los $1.630 en la previa de Nochebuena",
-   "resumen": "El dólar mayorista cerró el miércoles en $1.629, con una suba de un peso, mientras la atención estuvo en la sanción del Presupuesto 2027 y los anuncios de Milei.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-23",
-   "url": "https://www.ambito.com/finanzas/el-dolar-enfrenta-su-ultima-rueda-antes-navidad-el-discurso-javier-milei-y-la-aprobacion-del-presupuesto-2027-n6358934"
+   "titulo": "Dólar blue hoy: a cuánto cotiza el viernes 25 de diciembre",
+   "resumen": "Con el feriado de Navidad, el blue se mantiene en $1.705 para la venta.",
+   "fuente": "La Nación",
+   "fecha": "2026-12-25",
+   "url": "https://www.lanacion.com.ar/economia/dolar/dolar-blue-hoy-a-cuanto-cotiza-el-viernes-25-de-diciembre-nid25122026/"
   }
  ]
 }
