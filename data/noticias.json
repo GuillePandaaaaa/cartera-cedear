@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-29T08:35-03:00",
+ "actualizado": "2026-12-30T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Musk: 'Nvidia es rigurosa con los precios', y desmiente un descuento para SpaceX",
+     "resumen": "Elon Musk salió a desmentir que SpaceX consiga un descuento en los chips de Nvidia. La acción acumula una baja de 25% en el año.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-29",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rigorous-consistent-pricing-says-195544074.html"
+    },
     {
      "titulo": "El pronóstico de US$130.000 millones de Nvidia ya excluye las ventas que cubre la nueva ley de chips",
      "resumen": "La nueva ley, que Trump dejó avanzar sin su firma, prohíbe vender los chips Blackwell de Nvidia a China, pero la proyección de US$130.000 millones de la compañía ya no contaba con esas ventas.",
@@ -18,20 +25,21 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-27",
      "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
-    },
-    {
-     "titulo": "Nvidia sube 4,4% por versiones de un pedido de chips de SpaceX por US$250.000 millones",
-     "resumen": "La acción cerró el miércoles en US$140,81 y recuperó casi toda la baja del martes. Pesaron versiones de un pedido de chips de IA de SpaceX y las señales de Trump de que no quiere firmar la nueva ley de exportaciones.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-23",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"
     }
    ]
   },
   {
    "ticker": "KO",
    "nombre": "Coca-Cola",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "En 2026 ganó lo aburrido: Coca-Cola le ganó a las Siete Magníficas",
+     "resumen": "Coca-Cola sube 35,7% en el año, a US$94,86, y superó a las grandes tecnológicas. Con la suba, su rendimiento por dividendo bajó a cerca de 2,2%, el más bajo desde enero de 2008.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-29",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/boring-won-2026-coke-altria-121335212.html"
+    }
+   ]
   },
   {
    "ticker": "MSFT",
@@ -48,6 +56,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "El Nasdaq cae con Micron al frente de la venta tecnológica y suben los rendimientos del Tesoro",
+     "resumen": "El S&P 500 bajó 0,34% a 7.393 y el Nasdaq 0,61% el martes, mientras el rendimiento del bono a 10 años quedó por encima de 5%. Aun así, el S&P sube 8% en el año.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-29",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
+    },
+    {
      "titulo": "Wall Street baja por la tensión con Cuba y los nuevos controles a los chips",
      "resumen": "El S&P 500 cayó 0,16% a 7.419 y el Nasdaq 0,38% el lunes, al arrancar la última semana del año, después de los ataques de EE.UU. sobre Cuba y la escalada con China por la exportación de chips.",
      "fuente": "Yahoo Finance",
@@ -60,13 +75,6 @@
      "fuente": "CNBC",
      "fecha": "2026-12-28",
      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
-    },
-    {
-     "titulo": "Wall Street cierra en alza la rueda corta de Nochebuena y alimenta el rally de Santa Claus",
-     "resumen": "El S&P 500 subió 0,71% a 7.431 el jueves y el Dow 0,86%, después de que EE.UU. y China extendieran seis meses su tregua comercial. Hoy el mercado está cerrado por Navidad.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-24",
-     "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
     }
    ]
   },
@@ -106,7 +114,15 @@
   {
    "ticker": "GOOGL",
    "nombre": "Alphabet",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Alphabet baja después de que Google informara el robo de código de sus modelos Gemini",
+     "resumen": "Google dijo que un atacante robó copias del código de dos de sus modelos de IA Gemini durante Navidad. La acción de Alphabet bajó levemente el martes.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-29",
+     "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+    }
+   ]
   },
   {
    "ticker": "MDLZ",
@@ -135,13 +151,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-26",
      "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html"
-    },
-    {
-     "titulo": "La ventaja de Apple sobre Alphabet llega a un récord de US$1,7 billones",
-     "resumen": "Apple sigue siendo la empresa más valiosa de EE.UU. y su distancia con Alphabet, la número dos, alcanzó un récord de US$1,7 billones, mientras los gigantes de la IA tropiezan.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-22",
-     "url": "https://finance.yahoo.com/markets/article/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-as-ai-giants-stumble-151358995.html"
     }
    ]
   },
@@ -155,6 +164,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin sigue trabado debajo de US$49.000 por la poca demanda y las salidas de los ETF",
+     "resumen": "Bitcoin se mantuvo por debajo de los US$49.000 el martes, con una demanda spot floja y salidas de los ETF.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-29",
+     "url": "https://ca.finance.yahoo.com/news/bitcoin-slips-below-49-000-085610825.html"
+    },
+    {
      "titulo": "Bitcoin se estanca debajo de US$50.000 por la tensión geopolítica",
      "resumen": "Bitcoin llegó a caer cerca de 4% el lunes, a la zona de US$47.700, después de los ataques de EE.UU. sobre Cuba y los nuevos controles a los chips.",
      "fuente": "Bloomberg",
@@ -167,38 +183,31 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-27",
      "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
-    },
-    {
-     "titulo": "Bitcoin se acerca a US$50.000 y extiende el rebote navideño",
-     "resumen": "Bitcoin siguió en alza en la previa de Navidad y se acercó a los US$50.000, con un vencimiento de opciones de unos US$9.000 millones en el horizonte.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-24",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-50k-crypto-extends-080318114.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar: el mercado abre la penúltima rueda del año con la brecha debajo del 7%",
-   "resumen": "El MEP bajó 0,7% a $1.652,57 y el CCL 0,9% a $1.742,79. El techo de la banda cambiaria está en $2.028,60.",
+   "titulo": "Dólar hoy: a cuánto opera este miércoles 30 de diciembre",
+   "resumen": "El oficial en el Banco Nación está a $1.605/$1.655 y el blue a $1.700/$1.720. El CCL ronda los $1.742.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-30",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-miercoles-30-diciembre-n6360836"
+  },
+  {
+   "titulo": "El BCRA encadenó tres ruedas sin comprar, aunque las reservas subieron levemente",
+   "resumen": "El Central no compró dólares por tercera rueda seguida. Las reservas subieron u$s16 millones, a u$s52.775 millones, y las compras de 2026 suman u$s17.136 millones.",
    "fuente": "Ámbito",
    "fecha": "2026-12-29",
-   "url": "https://www.ambito.com/finanzas/dolar-el-mercado-abre-la-penultima-rueda-del-ano-la-brecha-debajo-del-7-n6360469"
+   "url": "https://www.ambito.com/finanzas/dolar-el-bcra-encadeno-su-tercera-rueda-seguida-compras-aunque-las-reservas-anotaron-un-leve-repunte-n6360738"
   },
   {
-   "titulo": "El oficial cerró en máximos nominales, los financieros cayeron hasta 1% y la brecha perforó el 7%",
-   "resumen": "El mayorista cerró el lunes en $1.630, un máximo nominal, y el BCRA no compró dólares. Las reservas bajaron u$s219 millones, a u$s52.759 millones.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-28",
-   "url": "https://www.ambito.com/finanzas/el-dolar-abre-la-ultima-semana-del-ano-la-mira-puesta-los-vencimientos-enero-n6360110"
-  },
-  {
-   "titulo": "El dólar blue esquivó la baja del MEP y el CCL: saltó $15 y se alejó de los $1.700",
-   "resumen": "El blue subió $15 el lunes y cerró en $1.720 para la venta, a contramano de los dólares financieros.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-28",
-   "url": "https://www.ambito.com/finanzas/el-dolar-blue-desafio-la-baja-del-mep-y-el-ccl-salto-15-y-se-alejo-los-1700-n6360436"
+   "titulo": "El riesgo país volvió a superar los 800 puntos",
+   "resumen": "El riesgo país subió por encima de 800 puntos el martes, mientras el BCRA no compró dólares por tercer día y el mayorista bajó $1 a $1.629.",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29",
+   "url": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-volvio-a-superar-los-800-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/"
   }
  ]
 }
