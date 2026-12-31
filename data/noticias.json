@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T08:35-03:00",
+ "actualizado": "2026-12-31T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
@@ -56,6 +56,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "Wall Street cae por tercer día después de unas minutas de la Fed que apuntan a más subas",
+     "resumen": "El S&P 500 bajó 0,84% a 7.331 y el Nasdaq 0,83% el miércoles. Las minutas de la reunión de diciembre mostraron apoyo a varias subas de tasas en 2027 y los 11 sectores cerraron en baja. En el año, el S&P sube 7,1%.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-30",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
      "titulo": "El Nasdaq cae con Micron al frente de la venta tecnológica y suben los rendimientos del Tesoro",
      "resumen": "El S&P 500 bajó 0,34% a 7.393 y el Nasdaq 0,61% el martes, mientras el rendimiento del bono a 10 años quedó por encima de 5%. Aun así, el S&P sube 8% en el año.",
      "fuente": "Yahoo Finance",
@@ -68,28 +75,13 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-28",
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-28-221655067.html"
-    },
-    {
-     "titulo": "Los futuros caen al arrancar la última semana de 2026",
-     "resumen": "Los futuros de Wall Street bajaban el lunes, al inicio de la última semana del año, mientras los inversores evalúan un ataque de EE.UU. sobre Cuba y la nueva ley de control de chips.",
-     "fuente": "CNBC",
-     "fecha": "2026-12-28",
-     "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
     }
    ]
   },
   {
    "ticker": "MELI",
    "nombre": "MercadoLibre",
-   "noticias": [
-    {
-     "titulo": "Los riesgos de la cartera de préstamos podrían cambiar el caso de inversión en MercadoLibre",
-     "resumen": "Las principales preocupaciones de corto plazo son la calidad del crédito en Brasil y la presión impositiva, que junto con la competencia de Amazon podrían achicar los márgenes.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-23",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/loan-book-risks-might-change-171151667.html"
-    }
-   ]
+   "noticias": []
   },
   {
    "ticker": "O",
@@ -115,6 +107,13 @@
    "ticker": "GOOGL",
    "nombre": "Alphabet",
    "noticias": [
+    {
+     "titulo": "Alphabet informa una intrusión en el entorno de prueba de Google Cloud",
+     "resumen": "Alphabet reveló que un hacker accedió al entorno de pruebas de su nube. Su acción cayó cerca de 1% el miércoles, mientras las de ciberseguridad como CrowdStrike y Palo Alto subían más de 3%.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-30",
+     "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html"
+    },
     {
      "titulo": "Alphabet baja después de que Google informara el robo de código de sus modelos Gemini",
      "resumen": "Google dijo que un atacante robó copias del código de dos de sus modelos de IA Gemini durante Navidad. La acción de Alphabet bajó levemente el martes.",
@@ -164,6 +163,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin vuelve a pasar los US$51.000 horas después de las minutas de la Fed",
+     "resumen": "Bitcoin recuperó los US$51.000 el 31 de diciembre, su nivel más alto en 26 días, aunque cierra 2026 con una caída de más de 40%.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-31",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-back-above-51-104515870.html"
+    },
+    {
      "titulo": "Bitcoin sigue trabado debajo de US$49.000 por la poca demanda y las salidas de los ETF",
      "resumen": "Bitcoin se mantuvo por debajo de los US$49.000 el martes, con una demanda spot floja y salidas de los ETF.",
      "fuente": "Yahoo Finance",
@@ -176,38 +182,31 @@
      "fuente": "Bloomberg",
      "fecha": "2026-12-28",
      "url": "https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency"
-    },
-    {
-     "titulo": "Bitcoin se sostiene cerca de US$50.000 mientras busca rumbo para 2027",
-     "resumen": "Bitcoin subió 1% a la zona de US$49.800 el domingo, cerca de los US$50.000, aunque acumula una baja de alrededor de 43% en 2026.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-27",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto opera este miércoles 30 de diciembre",
-   "resumen": "El oficial en el Banco Nación está a $1.605/$1.655 y el blue a $1.700/$1.720. El CCL ronda los $1.742.",
+   "titulo": "Dólar hoy: a cuánto cotiza este jueves 31 de diciembre",
+   "resumen": "En la última rueda del año el oficial del Banco Nación está a $1.605/$1.655 y el mayorista en $1.630. El MEP cotiza a $1.662,32 y el CCL a $1.762,29.",
+   "fuente": "Ámbito",
+   "fecha": "2026-12-31",
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-jueves-31-diciembre-n6361306"
+  },
+  {
+   "titulo": "El BCRA compró u$s17.148 millones en 2026, la segunda mayor cifra en 23 años",
+   "resumen": "Solo en 2024 compró más (u$s18.710 millones). Las reservas brutas cerraron en u$s50.359 millones por movimientos de fin de mes, u$s9.192 millones más que a fines de 2025.",
    "fuente": "Ámbito",
    "fecha": "2026-12-30",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-miercoles-30-diciembre-n6360836"
+   "url": "https://www.ambito.com/finanzas/el-bcra-compro-us17148-millones-2026-la-segunda-mayor-cifra-23-anos-cuanto-crecieron-las-reservas-n6361206"
   },
   {
-   "titulo": "El BCRA encadenó tres ruedas sin comprar, aunque las reservas subieron levemente",
-   "resumen": "El Central no compró dólares por tercera rueda seguida. Las reservas subieron u$s16 millones, a u$s52.775 millones, y las compras de 2026 suman u$s17.136 millones.",
-   "fuente": "Ámbito",
-   "fecha": "2026-12-29",
-   "url": "https://www.ambito.com/finanzas/dolar-el-bcra-encadeno-su-tercera-rueda-seguida-compras-aunque-las-reservas-anotaron-un-leve-repunte-n6360738"
-  },
-  {
-   "titulo": "El riesgo país volvió a superar los 800 puntos",
-   "resumen": "El riesgo país subió por encima de 800 puntos el martes, mientras el BCRA no compró dólares por tercer día y el mayorista bajó $1 a $1.629.",
+   "titulo": "El dólar subió 12% en 2026, perdió contra la inflación y quedó a 400 pesos del techo de la banda",
+   "resumen": "El mayorista cerró el año en $1.630 y quedó 24,6% debajo del techo de las bandas cambiarias. En el año subió alrededor de 12%, menos que la inflación.",
    "fuente": "Infobae",
-   "fecha": "2026-12-29",
-   "url": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-volvio-a-superar-los-800-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/"
+   "fecha": "2026-12-30",
+   "url": "https://www.infobae.com/economia/2026/12/30/el-dolar-subio-12-en-2026-perdio-contra-la-inflacion-y-quedo-a-400-pesos-del-techo-de-las-bandas/"
   }
  ]
 }
