@@ -1,10 +1,17 @@
 {
- "actualizado": "2026-12-31T08:35-03:00",
+ "actualizado": "2027-01-01T08:35-03:00",
  "cedears": [
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
    "noticias": [
+    {
+     "titulo": "Nvidia cierra 2026 con una baja de 28% y pierde US$1,3 billones de valor",
+     "resumen": "Nvidia terminó el año con una caída de alrededor de 28%, su peor año desde 2022, pese a que sus ingresos casi se duplicaron. Su valor de mercado bajó a cerca de US$3,2 billones.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-31",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-closes-2026-down-28-213814032.html"
+    },
     {
      "titulo": "Musk: 'Nvidia es rigurosa con los precios', y desmiente un descuento para SpaceX",
      "resumen": "Elon Musk salió a desmentir que SpaceX consiga un descuento en los chips de Nvidia. La acción acumula una baja de 25% en el año.",
@@ -18,13 +25,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-28",
      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-130-billion-forecast-already-144728366.html"
-    },
-    {
-     "titulo": "Trump no firmará la ley de control de exportación de chips, pero la deja avanzar",
-     "resumen": "Trump dijo que no va a firmar la ley que restringe el acceso de China a chips avanzados de IA porque 'daña seriamente' la relación con China, aunque la va a dejar convertirse en ley sin su firma.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-27",
-     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
     }
    ]
   },
@@ -56,6 +56,13 @@
    "nombre": "S&P 500 (ETF)",
    "noticias": [
     {
+     "titulo": "Wall Street cierra 2026 con cuatro bajas seguidas y el S&P 500 sube 6% en el año",
+     "resumen": "El S&P 500 cayó 0,9% el 31 de diciembre y terminó 2026 en 7.265, con una suba anual de alrededor de 6%, la menor de los últimos cuatro años. El Nasdaq ganó 5,4% y el Dow 3% en el año.",
+     "fuente": "CNBC",
+     "fecha": "2026-12-31",
+     "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+    },
+    {
      "titulo": "Wall Street cae por tercer día después de unas minutas de la Fed que apuntan a más subas",
      "resumen": "El S&P 500 bajó 0,84% a 7.331 y el Nasdaq 0,83% el miércoles. Las minutas de la reunión de diciembre mostraron apoyo a varias subas de tasas en 2027 y los 11 sectores cerraron en baja. En el año, el S&P sube 7,1%.",
      "fuente": "Yahoo Finance",
@@ -68,13 +75,6 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-29",
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
-    },
-    {
-     "titulo": "Wall Street baja por la tensión con Cuba y los nuevos controles a los chips",
-     "resumen": "El S&P 500 cayó 0,16% a 7.419 y el Nasdaq 0,38% el lunes, al arrancar la última semana del año, después de los ataques de EE.UU. sobre Cuba y la escalada con China por la exportación de chips.",
-     "fuente": "Yahoo Finance",
-     "fecha": "2026-12-28",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-28-221655067.html"
     }
    ]
   },
@@ -131,7 +131,15 @@
   {
    "ticker": "AMZN",
    "nombre": "Amazon",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Amazon le gana a Microsoft, Alphabet, Meta y Oracle en 2026 gracias a AWS",
+     "resumen": "Amazon fue la gran tecnológica de la nube con mejor desempeño en 2026, impulsada por la recuperación de AWS, cuyas ventas crecieron 39% a US$46.000 millones.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-31",
+     "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html"
+    }
+   ]
   },
   {
    "ticker": "AAPL",
@@ -163,6 +171,13 @@
    "nombre": "iShares Bitcoin Trust",
    "noticias": [
     {
+     "titulo": "Bitcoin devuelve las ganancias y cierra su peor año desde 2022, con una baja de 43%",
+     "resumen": "Pese al rebote de fin de año hacia los US$51.000, bitcoin terminó 2026 con una caída de más de 43%. Es la primera vez que encadena dos años seguidos en baja.",
+     "fuente": "Yahoo Finance",
+     "fecha": "2026-12-31",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html"
+    },
+    {
      "titulo": "Bitcoin vuelve a pasar los US$51.000 horas después de las minutas de la Fed",
      "resumen": "Bitcoin recuperó los US$51.000 el 31 de diciembre, su nivel más alto en 26 días, aunque cierra 2026 con una caída de más de 40%.",
      "fuente": "Yahoo Finance",
@@ -175,38 +190,31 @@
      "fuente": "Yahoo Finance",
      "fecha": "2026-12-29",
      "url": "https://ca.finance.yahoo.com/news/bitcoin-slips-below-49-000-085610825.html"
-    },
-    {
-     "titulo": "Bitcoin se estanca debajo de US$50.000 por la tensión geopolítica",
-     "resumen": "Bitcoin llegó a caer cerca de 4% el lunes, a la zona de US$47.700, después de los ataques de EE.UU. sobre Cuba y los nuevos controles a los chips.",
-     "fuente": "Bloomberg",
-     "fecha": "2026-12-28",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency"
     }
    ]
   }
  ],
  "dolar": [
   {
-   "titulo": "Dólar hoy: a cuánto cotiza este jueves 31 de diciembre",
-   "resumen": "En la última rueda del año el oficial del Banco Nación está a $1.605/$1.655 y el mayorista en $1.630. El MEP cotiza a $1.662,32 y el CCL a $1.762,29.",
+   "titulo": "Dólar oficial hoy: a cuánto cotiza este viernes 1 de enero",
+   "resumen": "Con el feriado de Año Nuevo no hay nuevas cotizaciones mayoristas. En el Banco Nación el oficial sigue a $1.605/$1.655 y el blue a $1.695/$1.715.",
+   "fuente": "El Cronista",
+   "fecha": "2027-01-01",
+   "url": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-viernes-1-de-enero/"
+  },
+  {
+   "titulo": "Dólar hoy: a cuánto cerró este jueves 31 de diciembre",
+   "resumen": "El oficial del Banco Nación cerró 2026 a $1.605/$1.655. El blue terminó en $1.715, el MEP en $1.662,32 y el CCL en $1.762,29.",
    "fuente": "Ámbito",
    "fecha": "2026-12-31",
-   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-jueves-31-diciembre-n6361306"
+   "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-31-diciembre-n6361549"
   },
   {
-   "titulo": "El BCRA compró u$s17.148 millones en 2026, la segunda mayor cifra en 23 años",
-   "resumen": "Solo en 2024 compró más (u$s18.710 millones). Las reservas brutas cerraron en u$s50.359 millones por movimientos de fin de mes, u$s9.192 millones más que a fines de 2025.",
-   "fuente": "Ámbito",
+   "titulo": "El riesgo país bajó casi 19% en diciembre y las acciones argentinas subieron hasta 14%",
+   "resumen": "En diciembre el riesgo país cayó cerca de 19% y las acciones argentinas en Wall Street llegaron a subir 14%.",
+   "fuente": "La Nación",
    "fecha": "2026-12-30",
-   "url": "https://www.ambito.com/finanzas/el-bcra-compro-us17148-millones-2026-la-segunda-mayor-cifra-23-anos-cuanto-crecieron-las-reservas-n6361206"
-  },
-  {
-   "titulo": "El dólar subió 12% en 2026, perdió contra la inflación y quedó a 400 pesos del techo de la banda",
-   "resumen": "El mayorista cerró el año en $1.630 y quedó 24,6% debajo del techo de las bandas cambiarias. En el año subió alrededor de 12%, menos que la inflación.",
-   "fuente": "Infobae",
-   "fecha": "2026-12-30",
-   "url": "https://www.infobae.com/economia/2026/12/30/el-dolar-subio-12-en-2026-perdio-contra-la-inflacion-y-quedo-a-400-pesos-del-techo-de-las-bandas/"
+   "url": "https://www.lanacion.com.ar/economia/el-riesgo-pais-bajo-casi-19-en-diciembre-y-las-acciones-argentinas-escalaron-hasta-14-en-wall-street-nid30122026/"
   }
  ]
 }
